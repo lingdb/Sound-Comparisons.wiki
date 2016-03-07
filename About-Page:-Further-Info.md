@@ -3,7 +3,7 @@ Sound Comparisons:  Exploring Diversity in Phonetics across Language Families
 Welcome to Sound Comparisons, a website structure for exploring diversity in phonetics across language families from around the world.  
 
 We already cover hundreds of regional languages, dialects and accents across various language families:
-* * * * * in Europe:  the http://www.soundcomparisons.com/Romance, Germanic, Balto-Slavic and Celtic families, and accents of English
+* * * * * in Europe:  the [Romance](http://www.soundcomparisons.com/Romance), [Germanic](http://www.soundcomparisons.com/Germanic), [Balto-Slavic](http://www.soundcomparisons.com/Slavic) and [Celtic](http://www.soundcomparisons.com/Celtic) families, and [Romance][accents of English](http://www.soundcomparisons.com/Englishes)
 * * * * * in the Andes:  the Quechua, Aymara, Uru and [Mapudungun](http://www.soundcomparisons.com/Mapudungun) families
 * * * * * in Vanuatu:  the Austronesian languages of Malakula island, the ‘Galapagos of language evolution’ 
 
