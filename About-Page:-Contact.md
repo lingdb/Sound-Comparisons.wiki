@@ -1,4 +1,4 @@
 # Contact
 
-Please contact heggarty@shh.mpg.de
+Please contact:  heggarty _AT_ shh.mpg.de
 
