@@ -1,0 +1,3 @@
+# Research
+
+These websites are intended to support research in linguistics, and more widely into how linguistic data can help understand the history and prehistory of the populations that spoke the language families we cover.  For examples of how this works, see the ‘network’ representations of divergence in phonetics between accents of English, and other languages of the Germanic language family, available [here](http://dx.doi.org/10.1098/rstb.2010.0099).  For more examples, see also [here](https://shh-mpg.academia.edu/PaulHeggarty).
