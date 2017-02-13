@@ -137,6 +137,12 @@ The two tiers that are relevant to the **Insert glosses** function are `~ADJUST~
 
 Now you can move on to manually adjusting the segmentation and speech identification.
 
+## Advanced options
+
+The default `Insert glosses` settings assume that your index file includes +++++
+
+OPTIONS: double, etc.
+
 ## Manual adjustments
 
 ### Segmentation
@@ -168,11 +174,6 @@ Manually adjusting **speech identification** is done by **adding or removing the
 In the previous example, we saw one way to use the removal of `s` (along with moving segment boundaries) to manually fix the identification of speech. 
 
 Another use of this technique is for when background noise is incorrectly identified as speech. To remedy this, simply delete the `s` from the `~AUTO-DET~` tier.
-
-
-
-OPTIONS: double, etc.
-
 
 
 # Usage: Finalize processing
