@@ -40,6 +40,23 @@ Now, when you select either a **Sound** or **TextGrid** object in the Object Win
 
 # Usage: Detect and segment speech
 
+The first step in using the script is to create the default TextGrid and auto-detect speech, optionally adding margins to the left and/or right of the auto-detected speech intervals.
+
+## Basic usage
+
+1. Open an audio file as a `Sound` object in the **Objects** window (`Open` | `Read from file...`). Note that the script will *not* work with audio opened as a LongSound object.
+2. Make sure the recently opened `Sound` object is selected.
+3. Click on the `SndCmp: AutoCreate` dynamic button at the bottom left of the **Objects** window.
+4. The script's interface will now appear, as seen in the following screenshot:
+![auto-create-tiers-and-speech-segments.praat interface window](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--auto-create-script-window.png)
+5. Select the `Detect and segment speech` option.
+6. Click on `OK`. 
+7. You will now have a `TextGrid` object in the **Objects** window. Select both the `Sound` and `TextGrid` objects, and then click on the `View & Edit` button at the top right.
+
+Now you can review the automatic segmentation. At this stage, it's recommended that you not make any *manual* adjustments -- rather, you should see if the default values used by the script have produced accurate auto-segmentations in most cases. If so, then proceed to the **Insert glosses** section. If not, continue on to **Advanced options**.
+
+## Advanced options
+
 
 # Usage: Insert glosses
 
