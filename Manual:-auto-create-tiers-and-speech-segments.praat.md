@@ -35,7 +35,7 @@ Download the `auto-create-tiers-and-speech-segments.praat` file from [here](http
 4. Now repeat steps 1. and 2.
 5. In the **Add to dynamic menu** window, type `TextGrid` in the *Class 1* field, `1` in the *Number 1:* field, and `SndCmp: AutoCreate` in the *Command:* field. Leave all other fields with their default values and click on `OK`.
 
-Now, when you select either a **Sound** or **TextGrid** object in the Object Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot:
+Now, when you select either a **Sound** or **TextGrid** object in the Object Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot (note that the button name is slightly different here):
 ![Praat dynamic menu](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Dynamic-menu.png)
 
 # Usage: Detect and segment speech
@@ -53,9 +53,18 @@ The first step in using the script is to create the default TextGrid and auto-de
 6. Click on `OK`. 
 7. You will now have a `TextGrid` object in the **Objects** window. Select both the `Sound` and `TextGrid` objects, and then click on the `View & Edit` button at the top right.
 
-Now you can review the automatic segmentation. At this stage, it's recommended that you not make any *manual* adjustments -- rather, you should see if the default values used by the script have produced accurate auto-segmentations in most cases. If so, then proceed to the **Insert glosses** section. If not, continue on to **Advanced options**.
+Now you can review the automatic segmentation. At this stage, it's recommended that you not make any *manual* adjustments -- rather, you should see if the default values used by the script have produced accurate auto-segmentation in most cases. If so, then proceed to the **Insert glosses** section. If not, continue on to **Advanced options**.
 
 ## Advanced options
+
+The advanced options of the `Detect and segment speech` function allow you to customize the parameters used by the speech auto-detection algorithm.
+
+- **Silence threshold (dB)**: This value determines what the algorithm considers to be silence. Remember that we're talking about *linguistic* silence here, rather than acoustic silence, so for our purposes background noise counts as silence. This value must always be a negative number. This is **not** an absolute number, but rather the difference in dB between the peak intensity in the audio file (the loudest sound it contains) and what will be considered silence. We could express this as `Silence = Peak_Intensity - Silence_Threshold` (though technically we're not subtracting the silence threshold but rather adding a negative value for it).
+- **Min silence interval duration (ms)**: 
+- **Min speech interval duration (ms)**: 
+- **Additional left margin (ms)**: 
+- **Additional right margin (ms)**: 
+- **Debug segmentation**: 
 
 
 # Usage: Insert glosses
