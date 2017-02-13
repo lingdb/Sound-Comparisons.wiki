@@ -20,13 +20,13 @@ This Praat script, `auto-create-tiers-and-speech-segments.praat`, performs the f
 - Remove debugging and auto-detection tiers, if present.
 - Prompt the user to save the newly-created TextGrid file.
 
-If you're feeling exceedingly lucky, you can choose to run all three options at once and hope everything falls into place. However, greatest flexibility and best results will be had by running each of the three functions separately, while adjusting the script parameters after the first one and doing manual adjustments after the second one.
+If you're feeling exceedingly lucky, you can choose to run all three functions at once and hope everything falls into place. However, greatest flexibility and best results will be had by running each of the three functions separately, while adjusting the script parameters after the first one and doing manual adjustments after the second one.
 
 # Installation
 
 ## Praat
 
-We're going to assume that you have Praat installed in `C:\Praat` (Windows) or `~/Praat` (Linux). If not, it's probably a good idea to do so (adjusting your shortcuts to the program file). We're going to call both of these locations `[Praat Directory]`.
+We're going to assume that you have Praat installed in `C:\Praat` (Windows) or `~/Praat` (Linux, and presumably MacOS). If not, it's probably a good idea to move your installation to this directory (adjusting your shortcuts to the program file). We're going to call both of these locations `[Praat Directory]`.
 
 ## Script
 
