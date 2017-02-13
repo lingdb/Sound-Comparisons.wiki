@@ -24,7 +24,11 @@ If you're feeling exceedingly lucky, you can choose to run all three options at 
 
 # Installation
 
-We're going to assume that you have Praat installed in `C:\Praat` (Windows) or `~/Praat` (Linux). If not, it's probably a good idea to do so. We're going to call both of these `[Praat Directory]`.
+## Praat
+
+We're going to assume that you have Praat installed in `C:\Praat` (Windows) or `~/Praat` (Linux). If not, it's probably a good idea to do so (adjusting your shortcuts to the program file). We're going to call both of these locations `[Praat Directory]`.
+
+## Script
 
 Download the `auto-create-tiers-and-speech-segments.praat` file from [here](https://oc.gnz.mpg.de/owncloud/remote.php/webdav/SndComp/All%20-%20Scripts%20for%20Praat/auto-create-tiers-and-speech-segments.praat) and save it in `[Praat Directory]`. From this directory, you can manually open and run the script through Praat, but this is clumsy and inefficient, so we're going to add a pair of dynamic buttons to the Praat object window.
 
@@ -37,6 +41,12 @@ Download the `auto-create-tiers-and-speech-segments.praat` file from [here](http
 
 Now, when you select either a **Sound** or **TextGrid** object in the Object Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot (note that the button name is slightly different here):
 ![Praat dynamic menu](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Dynamic-menu.png)
+
+## Index files
+
+The **Insert glosses** function reads glosses from index files (currently `Brazil_index.txt` and `Malakula_index.txt`; you can find them **[here](https://oc.gnz.mpg.de/owncloud/index.php/apps/files?dir=/SndComp/All%20-%20Scripts%20for%20Praat/Index%20Files)**). 
+
+Download these files to `[Praat Directory]`. By default, the script is set to look for them in `C:\Praat` (for Windwows systems), but this can be easily changed by editing the script (which makes the change permanent) or typing the location into the `Index file path` field of the script's interface.
 
 # Usage: Detect and segment speech
 
@@ -99,6 +109,8 @@ Note that if you add too large of a margin, you may end up producing overlapping
 
 
 # Usage: Insert glosses
+
+This function takes the **TextGrid** created by the `Detect and segment speech` function and inserts glosses from index files in intervals detected as containing speech.
 
 
 # Usage: Finalize processing
