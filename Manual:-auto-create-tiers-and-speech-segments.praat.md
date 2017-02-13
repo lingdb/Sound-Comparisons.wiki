@@ -1,5 +1,7 @@
 # Introduction
 
+[Download](https://oc.gnz.mpg.de/owncloud/remote.php/webdav/SndComp/All%20-%20Scripts%20for%20Praat/auto-create-tiers-and-speech-segments.praat)
+
 This Praat script, `auto-create-tiers-and-speech-segments.praat`, performs the following functions:
 
 **Detect and segment speech**
@@ -24,7 +26,7 @@ If you're feeling exceedingly lucky, you can choose to run all three options at 
 
 We're going to assume that you have Praat installed in `C:\Praat` (Windows) or `~/Praat` (Linux). If not, it's probably a good idea to do so. We're going to call both of these `[Praat Directory]`.
 
-Download the `auto-create-tiers-and-speech-segments.praat` file to `[Praat Directory]`. From here, you can manually open and run the script through Praat, but this is clumsy and inefficient, so we're going to add a pair of dynamic buttons to the Praat object window.
+Download the `auto-create-tiers-and-speech-segments.praat` file from [here](https://oc.gnz.mpg.de/owncloud/remote.php/webdav/SndComp/All%20-%20Scripts%20for%20Praat/auto-create-tiers-and-speech-segments.praat) and save it in `[Praat Directory]`. From this directory, you can manually open and run the script through Praat, but this is clumsy and inefficient, so we're going to add a pair of dynamic buttons to the Praat object window.
 
 1. In the **Object** window, open the script in Praat: `Praat` | `Open Praat script...`.
 2. In the **Script** window, select `File` | `Add to dynamic menu...`.
