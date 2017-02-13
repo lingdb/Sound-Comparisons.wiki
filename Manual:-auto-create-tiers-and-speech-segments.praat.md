@@ -39,14 +39,14 @@ Download the `auto-create-tiers-and-speech-segments.praat` file from **[here](ht
 4. Now repeat steps 1. and 2.
 5. In the **Add to dynamic menu** window, type `TextGrid` in the *Class 1* field, `1` in the *Number 1:* field, and `SndCmp: AutoCreate` in the *Command:* field. Leave all other fields with their default values and click on `OK`.
 
-Now, when you select either a **Sound** or **TextGrid** object in the **Objects** Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot (note that the button name is slightly different here):
+Now, when you select either a `Sound` or `TextGrid` object in the **Objects** Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot (note that the button name is slightly different here):
 ![Praat dynamic menu](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Dynamic-menu.png)
 
 ## Index files
 
 The **Insert glosses** function reads glosses from index files (currently `Brazil_index.txt` and `Malakula_index.txt`; you can find them **[here](https://oc.gnz.mpg.de/owncloud/index.php/apps/files?dir=/SndComp/All%20-%20Scripts%20for%20Praat/Index%20Files)**). 
 
-Download these files to `[Praat Directory]`. By default, the script is set to look for them in `C:\Praat` (for Windwows systems), but this can be easily changed by editing the script (which makes the change permanent) or typing the location into the `Index file path` field of the script's interface.
+Download these files to `[Praat Directory]`. By default, the script is set to look for them in `C:\Praat` (for Windows systems), but this can be easily changed by editing the script (which makes the change permanent) or typing the location into the `Index file path` field of the script's interface.
 
 # Usage: Detect and segment speech
 
@@ -59,7 +59,7 @@ The first step in using the script is to create the default TextGrid and auto-de
 3. Click on the `SndCmp: AutoCreate` dynamic button at the bottom left of the **Objects** window.
 4. The script's interface will now appear, as seen in the following screenshot:
 ![auto-create-tiers-and-speech-segments.praat interface window](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--auto-create-script-window.png)
-5. Select the `Detect and segment speech` option.
+5. Select the **Detect and segment speech** option.
 6. Click on `OK`. 
 7. You will now have a `TextGrid` object in the **Objects** window. Select both the `Sound` and `TextGrid` objects, and then click on the `View & Edit` button at the top right.
 
@@ -69,7 +69,7 @@ At this stage, it's recommended that you **not** make any *manual* adjustments -
 
 ## Advanced options
 
-The advanced options of the `Detect and segment speech` function allow you to customize the parameters used by the speech auto-detection algorithm. You'll almost certainly never get 100% accuracy, but that's to be expected. The idea is to adjust these parameters in order to get high enough accuracy to reduce the manual adjustments you'll have to make to a minimum.
+The advanced options of the **Detect and segment speech** function allow you to customize the parameters used by the speech auto-detection algorithm. You'll almost certainly never get 100% accuracy, but that's to be expected. The idea is to adjust these parameters in order to get high enough accuracy to reduce the manual adjustments you'll have to make to a minimum.
 
 Note that each time you run this function, the previous TextGrid is erased and a new one is generated.
 
@@ -112,12 +112,31 @@ Note that if you add too large of a margin, you may end up producing overlapping
 
 # Usage: Insert glosses
 
-This function takes the **TextGrid** created by the `Detect and segment speech` function and inserts glosses from index files into intervals detected as containing speech. These intervals are marked with `s` in the `~AUTO-DET~` tier. The glosses are inserted into the `Rfc-Form` tier.
+This function takes the `TextGrid` created by the **Detect and segment speech** function and inserts glosses from index files into intervals detected as containing speech. These intervals are marked with `s` in the `~AUTO-DET~` tier. The glosses are inserted into the `Rfc-Form` tier.
+
+After using this function once, open the TextGrid, make any manual adjustments you see fit, and then run the function again. The **Insert glosses** function does *not* overwrite any changes you make to intervals or speech markers (`s`).
 
 ## Basic usage
 
-1. Select the **TextGrid** in Praat's **Objects** window (be careful *not* to select the **Sound** object).
-2.
+1. Select the `TextGrid` in Praat's **Objects** window (be careful *not* to select the `Sound` object).
+2. Click the `SndCmp: AutoCreate` button.
+3. Select the **Insert glosses** option.
+4. Select an option from the `Type of elicitation` menu (*see below*).
+5. If the location of the index files is not correct in the `Index file path` field, correct it.
+6. Click on `OK`.
+7. Aside from an informational message in the Praat **Info Window**, there will be no visible changes.
+8. Select the `TextGrid` and `Sound` objects together and then click on the `View & Edit` button.
+
+You will now see a TextGrid with 14 or 15 tiers, depending on whether you selected the `Debug segmentation` option when running the **Detect and segment speech** function (which creates the `~AUTO-DET~` tier).
+
+The two tiers that are relevant to the **Insert glosses** function are `
+
+
+Note that the correct index file to be used with a given recording is auto-detected based on the name of the recording.
+
+
+
+OPTIONS: double, etc.
 
 ## Manual modification
 
