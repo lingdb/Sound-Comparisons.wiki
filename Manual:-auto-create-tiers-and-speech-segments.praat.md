@@ -161,20 +161,18 @@ In order to fix this, do the following:
 4. Once all manual adjustments have been made, re-run the script's **Insert glosses** function. The results will look like this:
 ![Fix Split Word 3](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-3.png)
 
-
-
-
 ### Speech identification
 
 Manually adjusting **speech identification** is done by **adding or removing the character `s`** in the `~AUTO-DET~` tier.
 
+In the previous example, we saw one way to use the removal of `s` (along with moving segment boundaries) to manually fix the identification of speech. 
 
-
+Another use of this technique is for when background noise is incorrectly identified as speech. To remedy this, simply delete the `s` from the `~AUTO-DET~` tier.
 
 
 
 OPTIONS: double, etc.
 
-## Manual modification
+
 
 # Usage: Finalize processing
