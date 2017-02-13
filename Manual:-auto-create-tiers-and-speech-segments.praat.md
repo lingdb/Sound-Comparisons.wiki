@@ -13,14 +13,14 @@ This Praat script, `auto-create-tiers-and-speech-segments.praat`, performs the f
 - Allow the user to review and manually change the automatic segmentation results, or to start over using new parameters.
 
 **Insert glosses**
-- Open Sound Comparisons index files and automatically insert the glosses they contain into the segments identified as containing speech. (Currently supports Malakula and Brazilian languages).
+- Auto-detect and open Sound Comparisons index files and automatically insert the glosses they contain into the segments identified as containing speech. (Currently supports Malakula and Brazilian languages).
 - Allow the user to modify the automatic gloss insertion results by changing whether a given segment is treated as speech or silence.
 
 **Finalize processing**
 - Remove debugging and auto-detection tiers, if present.
 - Prompt the user to save the newly-created TextGrid file.
 
-If you're feeling exceedingly lucky, you can choose to run all three options at once and hope everything falls into place. However, greatest flexibility and best results will be had by running each of the three functions separately and doing manual adjustments after the first two.
+If you're feeling exceedingly lucky, you can choose to run all three options at once and hope everything falls into place. However, greatest flexibility and best results will be had by running each of the three functions separately, while adjusting the script parameters after the first one and doing manual adjustments after the second one.
 
 # Installation
 
@@ -112,9 +112,11 @@ Note that if you add too large of a margin, you may end up producing overlapping
 
 # Usage: Insert glosses
 
-This function takes the `TextGrid` created by the **Detect and segment speech** function and inserts glosses from index files into intervals detected as containing speech. These intervals are marked with `s` in the `~AUTO-DET~` tier. The glosses are inserted into the `Rfc-Form` tier.
+This function takes the `TextGrid` created by the **Detect and segment speech** function and inserts glosses from an index file into intervals detected as containing speech. These intervals are marked with `s` in the `~AUTO-DET~` tier. The glosses are inserted into the `Rfc-Form` tier.
 
 After using this function once, open the TextGrid, make any manual adjustments you see fit, and then run the function again. The **Insert glosses** function does *not* overwrite any changes you make to intervals or speech markers (`s`).
+
+Once you're satisfied with the state of the `TextGrid`, run the **Finalize processing** function.
 
 ## Basic usage
 
@@ -129,10 +131,16 @@ After using this function once, open the TextGrid, make any manual adjustments y
 
 You will now see a TextGrid with 14 or 15 tiers, depending on whether you selected the `Debug segmentation` option when running the **Detect and segment speech** function (which creates the `~AUTO-DET~` tier).
 
-The two tiers that are relevant to the **Insert glosses** function are `
+The two tiers that are relevant to the **Insert glosses** function are `~ADJUST~`, where segments believed to contain speech are marked with `s`, and `Rfc-Form`, where glosses are inserted from the automatically selected index file. Below is an example:
+
+![TextGrid 1](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--TextGrid-1.png)
+
+## Manual adjustments
 
 
-Note that the correct index file to be used with a given recording is auto-detected based on the name of the recording.
+
+
+
 
 
 
