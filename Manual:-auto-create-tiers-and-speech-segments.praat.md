@@ -146,10 +146,22 @@ Manually adjusting the **segmentation** is mainly done by moving the blue segmen
 There are two main reasons for manually adjusting the segmentation:
 
 1. To correct incorrectly auto-detected speech-silence boundaries. This is simply a matter of moving one or more segment boundaries.
-2. To deal with single words that were detected as two (in conjunction with removing the `s` from one of the two segments). In the following image, the word "quatro" has an extremely long pause between the two syllables, and as a result was detected as two words, "quatro" and "cinco".
+2. To deal with single words that were detected as two (in conjunction with removing the `s` from one of the two segments). 
+
+In the following image, the word "quatro" has an extremely long pause between the two syllables, and as a result was detected as two words, "quatro" and "cinco".
+
 ![Fix Split Word 1](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-1.png)
 
+In order to fix this, do the following:
+
+1. Delete one of the two instances of `s` in the `~ADJUST~` tier. In this case we deleted the one over "cinco", but doesn't matter which one you remove. Also, note that it's not necessary to delete the word in the `Rfc-Form` tier.
+2. Move the two segment boundaries that contain "cinco" to the right, so they're located *after* the end of the word "quatro".
+3. Move the right boundary of the segment that contains "quatro" until it's past the end of the word. At this point the `TextGrid` should look like this:
 ![Fix Split Word 2](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-2.png)
+4. Once all manual adjustments have been made, re-run the script's **Insert glosses** function. The results will look like this:
+![Fix Split Word 3](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-3.png)
+
+
 
 
 ### Speech identification
