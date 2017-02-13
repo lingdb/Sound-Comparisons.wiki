@@ -53,20 +53,49 @@ The first step in using the script is to create the default TextGrid and auto-de
 6. Click on `OK`. 
 7. You will now have a `TextGrid` object in the **Objects** window. Select both the `Sound` and `TextGrid` objects, and then click on the `View & Edit` button at the top right.
 
-Now you can review the automatic segmentation. At this stage, it's recommended that you not make any *manual* adjustments -- rather, you should see if the default values used by the script have produced accurate auto-segmentation in most cases. If so, then proceed to the **Insert glosses** section. If not, continue on to **Advanced options**.
+Now you can review the automatic segmentation. Segments identified as having speech contain `s` in the adjustments tier (`~ADJUST~`), while segments identified as containing silence have empty intervals.
+
+At this stage, it's recommended that you **not** make any *manual* adjustments -- rather, you should check to see whether the default values used by the script have produced accurate auto-segmentation in most cases. If so, then proceed to the **Insert glosses** section where you'll learn how to make manual adjustments. If not, continue on to **Advanced options** so you can try to get better results with the auto-detection algorithm.
 
 ## Advanced options
 
 The advanced options of the `Detect and segment speech` function allow you to customize the parameters used by the speech auto-detection algorithm. You'll almost certainly never get 100% accuracy, but that's to be expected. The idea is to get high enough accuracy to reduce the manual adjustments you'll have to make to a minimum.
 
-- **Silence threshold (dB)**: This value determines what the algorithm considers to be silence. Remember that we're talking about *linguistic* silence here, rather than acoustic silence, so for our purposes background noise counts as silence. This value must always be a negative number. This is **not** an absolute number, but rather the difference in dB between the peak intensity in the audio file (the loudest sound it contains) and what will be considered silence. We could express this as `Silence = Peak_Intensity - Silence_Threshold` (though technically we're not subtracting the silence threshold but rather adding a negative value for it).
-- **Min silence interval duration (ms)**: This is the minimum length, in milliseconds, that is required for a section of audio to be classified as silence.
-- **Min speech interval duration (ms)**: This is the minimum length, in milliseconds, that is required for a section of audio to be classified as speech.
-- **Additional left margin (ms)**: This sets the additional left margin that is added to the auto-detected speech intervals. The auto-segmentation algorithm tends to produce extremely tight margins, often cutting off the very beginning and end of sounds. This allows you to fix that. Note that for playback purposes, it's a good idea to have at least a 100 ms left margin. 
-- **Additional right margin (ms)**: This sets the additional right margin that is added to the auto-detected speech intervals. The auto-segmentation algorithm tends to produce extremely tight margins, often cutting off the very beginning and end of sounds. This allows you to fix that. You'll probably want a shorter right margin than left margin.
-- **Debug segmentation**: This option shows the raw auto-detected speech intervals (without added margins) in a tier called `~AUTO-DET~`, allowing you to see the effects of the additional margin settings. 
+### Silence threshold (dB)
 
-Note that if you add too large of a margin, you may end up producing overlapping intervals. The debug option will make it apparent if this happens.
+This value determines what the algorithm considers to be silence. Remember that we're talking about *linguistic* silence here, rather than acoustic silence, so for our purposes background noise counts as silence. 
+
+This value must always be a negative number! 
+
+This is **not** an absolute number, but rather the difference in dB between the peak intensity in the audio file (the loudest sound it contains) and what will be considered silence. We could express this as `Silence = Peak_Intensity - Silence_Threshold` (though technically we're not subtracting the silence threshold but rather adding a negative value for it).
+
+### Min silence interval duration (ms)
+
+This is the minimum length, in milliseconds, that is required for a section of audio to be classified as silence. If you are seeing many words being broken up into two where there are stops or affricates (or silence for any other reason), you might consider *increasing* this value. 
+
+However, if words are spaced closely together (such as in a very fast elicitation session), a value here that is too high may cause two words to be interpreted as one.
+
+### Min speech interval duration (ms)
+
+This is the minimum length, in milliseconds, that is required for a section of audio to be classified as speech. 
+
+### Additional left margin (ms)
+
+This sets the additional left margin that is added to the auto-detected speech intervals. The auto-segmentation algorithm tends to produce extremely tight margins, often cutting off the very beginning and end of sounds. This allows you to fix that. 
+
+Note that for playback purposes (to avoid speaker popping), it's a good idea to have at least a 100 ms left margin.
+
+### Additional right margin (ms)
+
+This sets the additional right margin that is added to the auto-detected speech intervals. The auto-segmentation algorithm tends to produce extremely tight margins, often cutting off the very beginning and end of sounds. This allows you to fix that. 
+
+You'll probably want a shorter right margin than left margin.
+
+### Debug segmentation
+
+This option shows the raw auto-detected speech and silence intervals (**without added margins**) in a tier called `~AUTO-DET~`, allowing you to see the effects of the additional margin settings. 
+
+Note that if you add too large of a margin, you may end up producing overlapping intervals. This option will make it apparent if this happens.
 
 
 # Usage: Insert glosses
