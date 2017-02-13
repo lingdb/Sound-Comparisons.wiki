@@ -135,9 +135,26 @@ The two tiers that are relevant to the **Insert glosses** function are `~ADJUST~
 
 ![TextGrid 1](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--TextGrid-1.png)
 
+Now you can move on to manually adjusting the segmentation and speech identification.
+
 ## Manual adjustments
 
+### Segmentation
 
+Manually adjusting the **segmentation** is mainly done by moving the blue segment boundaries, which is done by **holding the `SHIFT` key and dragging the boundaries to the left or right with the mouse** (if you don't hold the `SHIFT` key, you only move the boundary in one tier, which should **never** be done).
+
+There are two main reasons for manually adjusting the segmentation:
+
+1. To correct incorrectly auto-detected speech-silence boundaries. This is simply a matter of moving one or more segment boundaries.
+2. To deal with single words that were detected as two (in conjunction with removing the `s` from one of the two segments). In the following image, the word "quatro" has an extremely long pause between the two syllables, and as a result was detected as two words, "quatro" and "cinco".
+![Fix Split Word 1](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-1.png)
+
+![Fix Split Word 2](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-2.png)
+
+
+### Speech identification
+
+Manually adjusting **speech identification** is done by **adding or removing the character `s`** in the `~AUTO-DET~` tier.
 
 
 
