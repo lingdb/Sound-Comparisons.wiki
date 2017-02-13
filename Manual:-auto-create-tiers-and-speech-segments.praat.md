@@ -14,7 +14,7 @@ This Praat script, `auto-create-tiers-and-speech-segments.praat`, performs the f
 
 **Insert glosses**
 - Auto-detect and open Sound Comparisons index files and automatically insert the glosses they contain into the segments identified as containing speech. (Currently supports Malakula and Brazilian languages).
-- Allow the user to modify the automatic gloss insertion results by changing whether a given segment is treated as speech or silence.
+- Allow the user to modify the automatic gloss insertion results by manually moving boundaries and/or changing whether a given segment is treated as speech or silence, without losing work.
 
 **Finalize processing**
 - Remove debugging and auto-detection tiers, if present.
