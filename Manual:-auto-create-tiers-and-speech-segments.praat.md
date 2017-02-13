@@ -30,16 +30,16 @@ We're going to assume that you have Praat installed in `C:\Praat` (Windows) or `
 
 ## Script
 
-Download the `auto-create-tiers-and-speech-segments.praat` file from [here](https://oc.gnz.mpg.de/owncloud/remote.php/webdav/SndComp/All%20-%20Scripts%20for%20Praat/auto-create-tiers-and-speech-segments.praat) and save it in `[Praat Directory]`. From this directory, you can manually open and run the script through Praat, but this is clumsy and inefficient, so we're going to add a pair of dynamic buttons to the Praat object window.
+Download the `auto-create-tiers-and-speech-segments.praat` file from **[here](https://oc.gnz.mpg.de/owncloud/remote.php/webdav/SndComp/All%20-%20Scripts%20for%20Praat/auto-create-tiers-and-speech-segments.praat)** and save it in `[Praat Directory]`. From this directory, you can manually open and run the script through Praat, but this is clumsy and inefficient, so we're going to add a pair of dynamic buttons to the Praat **Objects** window.
 
-1. In the **Object** window, open the script in Praat: `Praat` | `Open Praat script...`.
+1. In the **Objects** window, open the script in Praat: `Praat` | `Open Praat script...`.
 2. In the **Script** window, select `File` | `Add to dynamic menu...`.
 3. In the **Add to dynamic menu** window, type `Sound` in the *Class 1* field, `1` in the *Number 1:* field, and `SndCmp: AutoCreate` in the *Command:* field. Leave all other fields with their default values. Click on `OK` one the window looks as follows: 
 ![Praat dynamic menu creation window 1](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Add-to-dynamic-menu.png)
 4. Now repeat steps 1. and 2.
 5. In the **Add to dynamic menu** window, type `TextGrid` in the *Class 1* field, `1` in the *Number 1:* field, and `SndCmp: AutoCreate` in the *Command:* field. Leave all other fields with their default values and click on `OK`.
 
-Now, when you select either a **Sound** or **TextGrid** object in the Object Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot (note that the button name is slightly different here):
+Now, when you select either a **Sound** or **TextGrid** object in the **Objects** Window, you'll have a new button called `SndCmp: AutoCreate` in the dynamic menu on the right, as seen in this screenshot (note that the button name is slightly different here):
 ![Praat dynamic menu](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Dynamic-menu.png)
 
 ## Index files
@@ -69,7 +69,9 @@ At this stage, it's recommended that you **not** make any *manual* adjustments -
 
 ## Advanced options
 
-The advanced options of the `Detect and segment speech` function allow you to customize the parameters used by the speech auto-detection algorithm. You'll almost certainly never get 100% accuracy, but that's to be expected. The idea is to get high enough accuracy to reduce the manual adjustments you'll have to make to a minimum.
+The advanced options of the `Detect and segment speech` function allow you to customize the parameters used by the speech auto-detection algorithm. You'll almost certainly never get 100% accuracy, but that's to be expected. The idea is to adjust these parameters in order to get high enough accuracy to reduce the manual adjustments you'll have to make to a minimum.
+
+Note that each time you run this function, the previous TextGrid is erased and a new one is generated.
 
 ### Silence threshold (dB)
 
@@ -110,7 +112,13 @@ Note that if you add too large of a margin, you may end up producing overlapping
 
 # Usage: Insert glosses
 
-This function takes the **TextGrid** created by the `Detect and segment speech` function and inserts glosses from index files in intervals detected as containing speech.
+This function takes the **TextGrid** created by the `Detect and segment speech` function and inserts glosses from index files into intervals detected as containing speech. These intervals are marked with `s` in the `~AUTO-DET~` tier. The glosses are inserted into the `Rfc-Form` tier.
 
+## Basic usage
+
+1. Select the **TextGrid** in Praat's **Objects** window (be careful *not* to select the **Sound** object).
+2.
+
+## Manual modification
 
 # Usage: Finalize processing
