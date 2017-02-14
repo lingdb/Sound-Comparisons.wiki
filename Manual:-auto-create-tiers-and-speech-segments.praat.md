@@ -149,11 +149,11 @@ However, there are four other options for automatically inserting glosses:
 
 **Doubled words (suppress first word)**. This is for when each item in the index file was elicited twice in a row, but you only want to label the second one. Its output looks like this:
 
-` ` | `one` | `   ` | `two` | `     ` | `three` | `   ` | `four` | `   ` | `five`.
+`_____` | `one` | `_____` | `two` | `_____` | `three` | `_____` | `four` | `_____` | `five`.
 
 **Doubled words (suppress second word)**. This is for when each item in the index file was elicited twice in a row, but you only want to label the first one. The output looks like this:
 
-`one` | `   ` | `two` | `   ` | `three` | `   ` | `four` | `   ` | `five` | `   `.
+`one` | `_____` | `two` | `_____` | `three` | `_____` | `four` | `_____` | `five` | `_____`.
 
 **List applied twice**. This is for when you go through the list once and then repeat it a second time, as follows:
 
