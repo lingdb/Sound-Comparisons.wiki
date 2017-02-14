@@ -141,9 +141,13 @@ Now you can move on to manually adjusting the segmentation and speech identifica
 
 The default `Insert glosses` setting (**Normal**) assumes that your elicitation session (or the edited recording thereof) consists of one repetition of each item in the index file, like this: `one` | `two` | `three` | `four` | `five`.
 
-However, there are two other options for automatically inserting glosses:
+However, there are four other options for automatically inserting glosses:
 
-**Doubled words**. This is for when each item in the index file was elicited twice in a row, like this: `one` | `one` | `two` | `two` | `three` | `three` | `four` | `four` | `five` | `five`.
+**Doubled words (all)**. This is for when each item in the index file was elicited twice in a row, like this: `one` | `one` | `two` | `two` | `three` | `three` | `four` | `four` | `five` | `five`.
+
+**Doubled words (suppress first word)**. This is for when each item in the index file was elicited twice in a row, but you only want to label the second one. Its output looks like this: `` | `one` | `` | `two` | `` | `three` | `` | `four` | `` | `five`.
+
+**Doubled words (suppress second word)**. This is for when each item in the index file was elicited twice in a row, but you only want to label the first one. The output looks like this: `one` | `` | `two` | `` | `three` | `` | `four` | `` | `five` | ``.
 
 **List applied twice**. This is for when you go through the list once and then repeat it a second time, as follows: `one` | `two` | `three` | `four` | `five` | `one` | `two` | `three` | `four` | `five`.
 
