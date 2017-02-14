@@ -208,6 +208,7 @@ In the previous example, we saw one way to use the removal of `s` (along with mo
 
 Another use of this technique is for when background noise is incorrectly identified as speech. To remedy this, simply delete the `s` from the `~AUTO-DET~` tier.
 
+Finally, if a segment contains speech but is identified incorrectly as silence, inserting `s` will fix it.
 
 # Usage: Finalize processing
 
