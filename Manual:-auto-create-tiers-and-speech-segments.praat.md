@@ -178,7 +178,7 @@ In order to fix this, do the following:
 
 #### To insert a segment for a word that was not detected.
 
-It's possible that one or more words will not be detected by the automatic algorithm. This is especially likely to occur when significant background noise forces you to use a small value for the `Silence threshold` (meaning closer to 0, so -20 dB is lower than -40 dB).
+It's possible that one or more words will not be detected by the automatic algorithm. This is especially likely to occur when significant background noise forces you to use a small value for the `Silence threshold` (meaning closer to 0, so -20 dB is smaller than -40 dB).
 
 When this happens, the solution is to simply create a new interval for the undetected word, mark it as speech, and re-run the **Insert glosses** function of the script. The steps are as follows:
 
