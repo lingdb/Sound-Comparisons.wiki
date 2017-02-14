@@ -139,9 +139,13 @@ Now you can move on to manually adjusting the segmentation and speech identifica
 
 ## Advanced options
 
-The default `Insert glosses` settings assume that your index file includes +++++
+The default `Insert glosses` settings (**Normal**) assume that your elicitation session (or the edited recording thereof) consists of one repetition of each item in the index file, like this: `one` | `two` | `three` | `four` | `five`.
 
-OPTIONS: double, etc.
+However, there are two other options for automatically inserting glosses:
+
+**Doubled words**. This is for when each item in the index file was elicited twice in a row, like this: `one` | `one` | `two` | `two` | `three` | `three` | `four` | `four` | `five` | `five`.
+
+**List applied twice**. This is for when you go through the list once, and then repeat it a second time, as follows: `one` | `two` | `three` | `four` | `five` | `one` | `two` | `three` | `four` | `five`.
 
 ## Manual adjustments
 
