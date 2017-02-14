@@ -139,7 +139,7 @@ Now you can move on to manually adjusting the segmentation and speech identifica
 
 ## Advanced options
 
-The default `Insert glosses` settings (**Normal**) assume that your elicitation session (or the edited recording thereof) consists of one repetition of each item in the index file, like this: `one` | `two` | `three` | `four` | `five`.
+The default `Insert glosses` setting (**Normal**) assume that your elicitation session (or the edited recording thereof) consists of one repetition of each item in the index file, like this: `one` | `two` | `three` | `four` | `five`.
 
 However, there are two other options for automatically inserting glosses:
 
