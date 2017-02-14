@@ -116,7 +116,7 @@ This function takes the `TextGrid` created by the **Detect and segment speech** 
 
 After using this function once, open the TextGrid, make any manual adjustments you see fit, and then run the function again. The **Insert glosses** function does *not* overwrite any changes you make to intervals or speech markers (`s`).
 
-Once you're satisfied with the state of the `TextGrid`, run the **Finalize processing** function.
+You can repeat this process as much as you like. Once you're satisfied with the state of the `TextGrid`, run the **Finalize processing** function.
 
 ## Basic usage
 
@@ -135,28 +135,33 @@ The two tiers that are relevant to the **Insert glosses** function are `~ADJUST~
 
 ![TextGrid 1](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--TextGrid-1.png)
 
-Now you can move on to manually adjusting the segmentation and speech identification.
+Now you can move on to manually adjusting the segmentation and speech identification (*see below*).
 
 ## Advanced options
 
-The default `Insert glosses` setting (**Normal**) assume that your elicitation session (or the edited recording thereof) consists of one repetition of each item in the index file, like this: `one` | `two` | `three` | `four` | `five`.
+The default `Insert glosses` setting (**Normal**) assumes that your elicitation session (or the edited recording thereof) consists of one repetition of each item in the index file, like this: `one` | `two` | `three` | `four` | `five`.
 
 However, there are two other options for automatically inserting glosses:
 
 **Doubled words**. This is for when each item in the index file was elicited twice in a row, like this: `one` | `one` | `two` | `two` | `three` | `three` | `four` | `four` | `five` | `five`.
 
-**List applied twice**. This is for when you go through the list once, and then repeat it a second time, as follows: `one` | `two` | `three` | `four` | `five` | `one` | `two` | `three` | `four` | `five`.
+**List applied twice**. This is for when you go through the list once and then repeat it a second time, as follows: `one` | `two` | `three` | `four` | `five` | `one` | `two` | `three` | `four` | `five`.
 
 ## Manual adjustments
 
 ### Segmentation
 
-Manually adjusting the **segmentation** is mainly done by moving the blue segment boundaries, which is done by **holding the `SHIFT` key and dragging the boundaries to the left or right with the mouse** (if you don't hold the `SHIFT` key, you only move the boundary in one tier, which should **never** be done).
+Manually adjusting the **segmentation** mainly involves moving the blue segment boundaries, which is done by **holding the `SHIFT` key and dragging the boundaries to the left or right with the mouse** (if you don't hold the `SHIFT` key, you only move the boundary in *one* tier, which should **never** be done). 
 
-There are two main reasons for manually adjusting the segmentation:
+It can also be done by adding segment boundaries. This should always be done by **pressing `CTRL-F9`** in order to create the boundaries at the exact same point in time in all tiers. 
 
-1. To correct incorrectly auto-detected speech-silence boundaries. This is simply a matter of moving one or more segment boundaries.
-2. To deal with single words that were detected as two (in conjunction with removing the `s` from one of the two segments). 
+There are three main cases where you'll want to manually adjust the segmentation.
+
+#### To correct incorrectly auto-detected speech-silence boundaries. 
+
+This is simply a matter of moving one or more segment boundaries to a more appropriate location.
+
+#### To deal with single words that were detected as two (in conjunction with removing the `s` from one of the two segments). 
 
 In the following image, the word "quatro" has an extremely long pause between the two syllables, and as a result was detected as two words, "quatro" and "cinco".
 
@@ -171,6 +176,18 @@ In order to fix this, do the following:
 4. Once all manual adjustments have been made, re-run the script's **Insert glosses** function. The results will look like this:
 ![Fix Split Word 3](https://github.com/lingdb/Sound-Comparisons/blob/master/site/img/extern/Screenshot--Praat--Fix-Split-Word-3.png)
 
+#### To insert a segment for a word that was not detected.
+
+It's possible that one or more words will not be detected by the automatic algorithm. This is especially likely to occur when significant background noise forces you to use a small value for the `Silence threshold` (meaning closer to 0, so -20 dB is lower than -40 dB).
+
+When this happens, the solution is to simply create a new interval for the undetected word, mark it as speech, and re-run the **Insert glosses** function of the script. The steps are as follows:
+
+1. Select a point about 100 ms before the beginning of the word.
+2. Press `CTRL-F9`. This will insert a segment boundary in all tiers at the position of the cursor.
+3. Do the same after the end of the word.
+4. Type an `s` in the `~AUTO-DET~` tier of the interval you just created.
+5. Re-run the **Insert glosses** function of the script.
+
 ### Speech identification
 
 Manually adjusting **speech identification** is done by **adding or removing the character `s`** in the `~AUTO-DET~` tier.
@@ -181,3 +198,6 @@ Another use of this technique is for when background noise is incorrectly identi
 
 
 # Usage: Finalize processing
+
+This function is used when you're satisfied with the results of your work and wish to save them. It simply removes extra tiers and prompts the user to save the `TextGrid` is a folder of their choice.
+
