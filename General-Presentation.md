@@ -1,3 +1,25 @@
 _Soundcomparisons_ aims at collecting sound recordings of languages and dialects from all over the world, to compare them and realize scientific studies with these data. Furthermore, the data is made accessible to a broader public via the Soundcomparisons website. This wiki is supposed to give an insight to the internal work flow processes.
 
-![](C:\Users\waegerle\Desktop\Bilder fuer Wiki)
+1. Structure
+ 
+## 1.1 IT-Infrastructure: Database, Website and Server
+The sound storage and website system of Soundcomparisons is built upon a database written by Paul Heggarty. It is made accessible for a wider public via the website www.soundcomparisons.com,  created and maintained by Jakob Runge and Hans-Jörg Bibiko. The webserver is the online space granted by the MPI SHH Jena where all data concerning the website go. 
+See picture 1.
+
+## 1.2 Data and website management: Owncloud, Github, and Archive
+With the increasing number of sound files, the tasks of recording, cleaning up, splitting up and transcribing may require a division of work. Below we describe the means our project found out to work best until now for the requirements of the project.
+
+### 1.2.1  File processing: Owncloud
+Fieldworkers create data during the fieldwork. Depending on the quality of the recordings, those recordings need cleaning up. In case the person who makes the recording and the person who cleans the file up are not the same, Soundcomparisons uses the cloud system Owncloud (granted by MPI Jena, access with IT staff of the institute) for sharing files. There are currently seven folders, each for each languages family studied (on 21st of November 2015: Andean, Brazil, Celtic, Germanic, Romance, Slavic) + one folder for the Praat scripts. 
+
+Each language family folder contains at least 10 subfolders which display the working process a sound file goes through. Each of these subfolders are numbered and give information about who is in charge of this step in the process (LW = Laura Wägerle; PH = Paul Heggarty, etc.). [see picture 6 at the end of the document]
+
+Thus, in this process, fieldworkers create the names for their recordings, name their files according to the database and load up the raw sound files for the administrators. Administrators clean up files and provide the cleaned up files + text grid (see 2. Sound Processing) to the transcribers. Finally, transcribers load up transcriptions in order to be integrated to the website. Also, index files of each language family and guide sheets for recordings and editors are found here. [see picture 7 at the end of the document].
+
+See picture 3:
+ 
+Picture 3 The processing of a sound file
+
+### 1.2.2 File storing: the Archive
+At the end of each uploading period, original files, edited files and textgrid are saved on the local MPI-SHH server in Jena. The directory to this archive is this: T:\SndCompArchive (from outside, VPN-connection to the institute's network is required).
+
