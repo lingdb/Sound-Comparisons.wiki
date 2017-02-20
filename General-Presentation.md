@@ -1,10 +1,15 @@
 _Soundcomparisons_ aims at collecting sound recordings of languages and dialects from all over the world, to compare them and realize scientific studies with these data. Furthermore, the data is made accessible to a broader public via the Soundcomparisons website. This wiki is supposed to give an insight to the internal work flow processes.
 
-1. Structure
+https://cloud.githubusercontent.com/assets/10007762/23122115/32ed4cc8-f763-11e6-82cb-2774eb59a2f4.JPG
+_interface of Romance study on www.soundcomparisons.com_
+
+# 1. Structure
  
 ## 1.1 IT-Infrastructure: Database, Website and Server
 The sound storage and website system of Soundcomparisons is built upon a database written by Paul Heggarty. It is made accessible for a wider public via the website www.soundcomparisons.com,  created and maintained by Jakob Runge and Hans-Jörg Bibiko. The webserver is the online space granted by the MPI SHH Jena where all data concerning the website go. 
 See picture 1.
+
+
 
 ## 1.2 Data and website management: Owncloud, Github, and Archive
 With the increasing number of sound files, the tasks of recording, cleaning up, splitting up and transcribing may require a division of work. Below we describe the means our project found out to work best until now for the requirements of the project.
