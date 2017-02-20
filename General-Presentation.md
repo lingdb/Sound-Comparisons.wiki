@@ -1,6 +1,7 @@
 _Soundcomparisons_ aims at collecting sound recordings of languages and dialects from all over the world, to compare them and realize scientific studies with these data. Furthermore, the data is made accessible to a broader public via the Soundcomparisons website. This wiki is supposed to give an insight to the internal work flow processes.
 
 https://cloud.githubusercontent.com/assets/10007762/23122115/32ed4cc8-f763-11e6-82cb-2774eb59a2f4.JPG
+
 _interface of Romance study on www.soundcomparisons.com_
 
 # 1. Structure
