@@ -8,9 +8,10 @@ _interface of Romance study on www.soundcomparisons.com_
  
 ## 1.1 IT-Infrastructure: Database, Website and Server
 The sound storage and website system of Soundcomparisons is built upon a database written by Paul Heggarty. It is made accessible for a wider public via the website www.soundcomparisons.com,  created and maintained by Jakob Runge and Hans-Jörg Bibiko. The webserver is the online space granted by the MPI SHH Jena where all data concerning the website go. 
-See picture 1.
 
+https://cloud.githubusercontent.com/assets/10007762/23122429/75decc0e-f764-11e6-8816-bfa039a6bce3.JPG
 
+_Picture 2: Internal Structure of the Soundcomparisons Project_
 
 ## 1.2 Data and website management: Owncloud, Github, and Archive
 With the increasing number of sound files, the tasks of recording, cleaning up, splitting up and transcribing may require a division of work. Below we describe the means our project found out to work best until now for the requirements of the project.
@@ -23,8 +24,10 @@ Each language family folder contains at least 10 subfolders which display the wo
 Thus, in this process, fieldworkers create the names for their recordings, name their files according to the database and load up the raw sound files for the administrators. Administrators clean up files and provide the cleaned up files + text grid (see 2. Sound Processing) to the transcribers. Finally, transcribers load up transcriptions in order to be integrated to the website. Also, index files of each language family and guide sheets for recordings and editors are found here. [see picture 7 at the end of the document].
 
 See picture 3:
+
+https://cloud.githubusercontent.com/assets/10007762/23122496/b9ab66e0-f764-11e6-88d7-bf50b7f26424.JPG
  
-Picture 3 The processing of a sound file
+_Picture 3: The processing of a sound file_
 
 ### 1.2.2 File storing: the Archive
 At the end of each uploading period, original files, edited files and textgrid are saved on the local MPI-SHH server in Jena. The directory to this archive is this: T:\SndCompArchive (from outside, VPN-connection to the institute's network is required).
