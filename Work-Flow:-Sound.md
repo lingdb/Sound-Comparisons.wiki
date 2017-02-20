@@ -1,3 +1,5 @@
+_--- Please note that this page is still a draft, thanks. LW ---_
+
 This wiki page is supposed to give an insight to the project's structuring and work flow progress.
 
 https://cloud.githubusercontent.com/assets/10007762/23122115/32ed4cc8-f763-11e6-82cb-2774eb59a2f4.JPG
