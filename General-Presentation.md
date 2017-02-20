@@ -2,7 +2,7 @@ _Soundcomparisons_ aims at collecting sound recordings of languages and dialects
 
 https://cloud.githubusercontent.com/assets/10007762/23122115/32ed4cc8-f763-11e6-82cb-2774eb59a2f4.JPG
 
-_interface of Romance study on www.soundcomparisons.com_
+Picture 1: _Interface of Romance study on www.soundcomparisons.com_
 
 # 1. Structure
  
