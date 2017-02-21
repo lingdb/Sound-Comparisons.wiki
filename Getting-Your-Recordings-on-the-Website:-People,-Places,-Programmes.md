@@ -71,11 +71,11 @@ This is a default order - folder names and functionalities may be changed and ad
 
 We are using those audio-processing and file storing programmes:
 
-* Audacity: Sound processing freeware (dhttp://audacityteam.org/, version 2.0.5 or newer) + library add-in LAME (download at http://lame.sourceforge.net/download.php, 3.98.3 or newer)
+* **Audacity**: Sound processing freeware (dhttp://audacityteam.org/, version 2.0.5 or newer) + library add-in LAME (download at http://lame.sourceforge.net/download.php, 3.98.3 or newer)
 
-* Praat: Phonetic toolbox (http://www.fon.hum.uva.nl/praat/, version 5.4.15 or newer).
+* **Praat**: Phonetic toolbox (http://www.fon.hum.uva.nl/praat/, version 5.4.15 or newer).
 
-* ffmpeg: library and programs producing application, one copy on your local disk.
+* **ffmpeg**: library and programs producing application, one copy on your local disk.
 
-* Owncloud: an optional desktop version of this cloud service (https://owncloud.com/).
+* **Owncloud**: an optional desktop version of this cloud service (https://owncloud.com/).
 
