@@ -3,7 +3,9 @@ If you are a field worker and want to contribute your language data to the Sound
 In order for a recording to appear on the Soundcomparisons Website, it needs to go through a process of three steps:
 
 1) Cleaning up the sound file of noise like chicken, motorcycles, banging doors, singing neighbours and crickets...
+
 2) Tag the words you want to go to the website with the Phonetic Toolbox "Praat"
+
 3) Extracting from one long sound file the amount of individual sound files (three per word - in .mp3, .wav and .ogg) & uploading those individual sound files to the server, which is fed by our database.
 
 The chain fieldworker - editor - database needs to work as smoothly as possible to avoid extra hours of hard, but tedious work. Please have a look at the three groups "people", "places" and "programmes" in order to get an idea of how to proceed, where to get passwords, etc.
