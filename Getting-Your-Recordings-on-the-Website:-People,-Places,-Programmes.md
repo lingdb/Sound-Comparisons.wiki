@@ -6,7 +6,7 @@ In order for a recording to appear on the Soundcomparisons Website, it needs to 
 
 2) Editors tag the words to go to the website with the Phonetic Toolbox "Praat".
 
-3) Editors extract from one long sound file the amount of individual sound files (three per word - in .mp3, .wav and .ogg) & uploading those individual sound files to the server, which is fed by our database. (done by Editors)
+3) Editors extract from one long sound file the amount of individual sound files (three per word - in .mp3, .wav and .ogg) & upload those individual sound files to the server, which is fed by our database.
 
 The chain fieldworker - editor - database needs to work as smoothly as possible to avoid extra hours of hard, but tedious work. Please have a look at the three groups "people", "places" and "programmes" in order to get an idea of how to proceed, where to get passwords, etc.
 
