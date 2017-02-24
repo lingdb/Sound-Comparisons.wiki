@@ -2,11 +2,11 @@ If you are a field worker and want to contribute your language data to the Sound
 
 In order for a recording to appear on the Soundcomparisons Website, it needs to go through a process of three steps:
 
-1) Cleaning up the sound file of noise like chicken, motorcycles, banging doors, singing neighbours and crickets... (This is what Fieldworkers do. This does **not** imply cutting one recording into individual sound files. The Editors do that with the script we have.)
+1) Fieldworkers clean up and pre-edit the sound file so that it is mostly silent (cut off background noise) and that only the words that are supposed to go to the website are left in this master soundfile. This does **not** imply cutting one recording into individual sound files. The Editors do that with the script we have.)
 
-2) Tag the words you want to go to the website with the Phonetic Toolbox "Praat". (done by Editors)
+2) Editors tag the words to go to the website with the Phonetic Toolbox "Praat".
 
-3) Extracting from one long sound file the amount of individual sound files (three per word - in .mp3, .wav and .ogg) & uploading those individual sound files to the server, which is fed by our database. (done by Editors)
+3) Editors extract from one long sound file the amount of individual sound files (three per word - in .mp3, .wav and .ogg) & uploading those individual sound files to the server, which is fed by our database. (done by Editors)
 
 The chain fieldworker - editor - database needs to work as smoothly as possible to avoid extra hours of hard, but tedious work. Please have a look at the three groups "people", "places" and "programmes" in order to get an idea of how to proceed, where to get passwords, etc.
 
@@ -23,8 +23,11 @@ The chain fieldworker - editor - database needs to work as smoothly as possible 
 
 ## Transcribers
 - transcribe the pre-edited and cleaned up soundfiles into
+
  a) a textgrid, provided by the Editor or
+
  b) transcription tables created by Paul Heggarty, or
+
  c) into their own Excel (!) sheets ( -> please note that the whole infrastructure is based on Windows programming). 
 
 Fieldworkers may also adopt the Role of a transcriber, obviously.
