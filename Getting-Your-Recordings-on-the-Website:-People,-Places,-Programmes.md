@@ -23,9 +23,9 @@ The chain fieldworker - editor - database needs to work as smoothly as possible 
 
 ## Transcribers
 - transcribe the pre-edited and cleaned up soundfiles into
-* a) a textgrid, provided by the Editor or
-* b) transcription tables created by Paul Heggarty, or
-* c) into their own Excel (!) sheets ( -> please note that the whole infrastructure is based on Windows programming). 
+ a) a textgrid, provided by the Editor or
+ b) transcription tables created by Paul Heggarty, or
+ c) into their own Excel (!) sheets ( -> please note that the whole infrastructure is based on Windows programming). 
 
 Fieldworkers may also adopt the Role of a transcriber, obviously.
 
