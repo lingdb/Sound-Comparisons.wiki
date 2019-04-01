@@ -9,7 +9,8 @@ Aninao, M.J., Sadowsky, S., & Heggarty, P. 2019. Sound Comparisons:  Mapudungun.
 }
 
 ### Contributions
-* Project Design:  [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS),[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
+(In each category, ranked by biggest contributions first.)
+* Project Design:  [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS), [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
 * Fieldwork and Recordings:  30 by [María José Aninao](https://soundcomparisons.com/Contributors/MJA), 7 by [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS) and [Paul Heggarty](https://soundcomparisons.com/Contributors/PH). 
 * Phonetic Transcriptions:  [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS).
 * Sound-File Editing and Mark-Up:  [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS), [María José Aninao](https://soundcomparisons.com/Contributors/MJA), _et al._. 
