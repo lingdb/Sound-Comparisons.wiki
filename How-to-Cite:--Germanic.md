@@ -1,5 +1,5 @@
 ### _Cite As:_
-Paschen, L. et al. 2019. Sound Comparisons:  Germanic. Sound Comparisons:  A New Resource for Exploring Phonetic Diversity across Language Families of the World.
+Paschen, Ludger, Paul Heggarty, Warren Maguire, Jan Michalsky, Darja Dërmaku-Appelganz & Matthew Boutilier. 2019. Sound Comparisons:  Germanic. 
  https://soundcomparisons.com/Germanic
 
 ### _BibTeX Format:_
