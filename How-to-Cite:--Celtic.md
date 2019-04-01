@@ -1,9 +1,9 @@
-### Cite As:
+### _Cite As:_
 
 Anderson, C., & Heggarty, P. 2019. Sound Comparisons:  Celtic.  
  https://soundcomparisons.com/Celtic
 
-### BibTeX Format
+### _BibTeX Format:_
 
 @misc{anderson_sound_2019,
 	title = {Sound {Comparisons}:  {Celtic}},
@@ -13,24 +13,24 @@ Anderson, C., & Heggarty, P. 2019. Sound Comparisons:  Celtic.
 	keywords = {Celtic languages, Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
 }
 
-### Contributions
+### _Contributions_
 (In each category, ranked by biggest contributions first.)
 
-* **Project Design**:  
+* **_Project Design_**  
 [Cormac Anderson](https://soundcomparisons.com/Contributors/CA), [Paul Heggarty](https://soundcomparisons.com/Contributors/PH)
 
 
-* **Fieldwork and Recordings**:  
+* **_Fieldwork and Recordings_**  
 [Cormac Anderson](https://soundcomparisons.com/Contributors/CA), [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), Patagonian Welsh by [Ezequiel Koile](https://soundcomparisons.com/Contributors/EK).
 
-* **Phonetic Transcriptions**:  
+* **_Phonetic Transcriptions_**  
 [Cormac Anderson](https://soundcomparisons.com/Contributors/CA)
 
-* **Sound-File Editing and Mark-Up**:  
+* **_Sound-File Editing and Mark-Up_**  
 [Cormac Anderson](https://soundcomparisons.com/Contributors/CA), [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), [Laura Wägerle](https://soundcomparisons.com/Contributors/LW).
 
-* **Project Administration**:  
+* **_Project Administration_**  
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), [Cormac Anderson](https://soundcomparisons.com/Contributors/CA), [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), [Laura Wägerle](https://soundcomparisons.com/Contributors/LW).
 
-* **Quality Control and Meta-Data**:  
+* **_Quality Control and Meta-Data_**  
 [Cormac Anderson](https://soundcomparisons.com/Contributors/CA), [Paul Heggarty](https://soundcomparisons.com/Contributors/PH).
