@@ -28,10 +28,5 @@
 
 
 
-### Cite As:
-
-
-
-### BibTeX Format
 
 
