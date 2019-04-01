@@ -1,6 +1,6 @@
-# Soundcomparisons offline
+# Sound Comparisons offline
 
-There is an offline version of the Soundcomparisons website available
+There is an offline version of the Sound Comparisons website available
 that takes advantage of the fact that most of the code that the client uses
 is JavaScript running in the browser.
 
