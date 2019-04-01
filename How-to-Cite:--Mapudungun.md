@@ -1,10 +1,10 @@
 Aninao, M.J., Sadowsky, S., & Heggarty, P. 2019. Sound Comparisons:  Mapudungun.
  [https://soundcomparisons.com/Mapudungun](https://soundcomparisons.com/Mapudungun)
 
-@misc{aninao_sound_2019,
+@misc{sadowsky_sound_2019,
 	title = {Sound {Comparisons}:  {Mapudungun}},
-	url = {https://soundcomparisons.com/Mapudungun},
-	author = {Aninao, María José and Sadowsky, Scott and Heggarty, Paul},
+	url = {soundcomparisons.com/Mapudungun},
+	author = {Sadowsky, Scott and Aninao, María José and Heggarty, Paul},
 	year = {2019}
 }
 
