@@ -2,7 +2,7 @@
 
 
 
-### BibTex Format
+### BibTeX Format
 
 
 
@@ -21,3 +21,4 @@
 * **Project Administration**:  
 
 * **Quality Control and Meta-Data**:  
+
