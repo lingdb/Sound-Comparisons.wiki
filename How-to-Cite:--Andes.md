@@ -7,11 +7,10 @@ https://soundcomparisons.com/Andes
 
 @misc{heggarty_sound_2019,
 	title = {Sound {Comparisons}:  {Andes}},
-	url = {soundcomparisons.com/Andes},
-	journal = {Sound Comparisons:  A New Resource for Exploring Phonetic Diversity across Language Families of the World},
+	url = {https://soundcomparisons.com/Andes},
 	author = {Heggarty, Paul and Lawyer, Lewis C.},
 	year = {2019},
-	keywords = {SndComp ICPhS 2019}
+	keywords = {Aymara, Chipaya, Dialects, Indigenous languages of the Andes, Kichwa, Mapudungun, Phonetics, Quechua, Quichua, Recordings, Sound Comparisons, Transcriptions, Uro, Uru}
 }
 
 
