@@ -1,4 +1,4 @@
-# Funding and History of the _Sound Comparisons_ Research Project
+## Funding and History of the _Sound Comparisons_ Research Project
 
 ### Phase 1:  Funding:  AHRC, through University of Sheffield
 * From July 2001 to June 2004, the _Sound Comparisons_ research project, database and website(s) began with _Sounds of the Andean Languages_, with its original explorer website in both [English](http://www.quechua.org.uk/Eng/Sounds/Home/HomeWords.htm) and in [Spanish](http://www.quechua.org.uk/Sp/Sounds/Home/HomeWords.htm).  
