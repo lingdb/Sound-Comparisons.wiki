@@ -1,6 +1,6 @@
 ### _Cite As:_
 
-Anderson, C., & Heggarty, P. 2019. Sound Comparisons:  Celtic.  
+Anderson, Cormac & Paul Heggarty. 2019. Sound Comparisons:  Celtic.
  https://soundcomparisons.com/Celtic
 
 ### _BibTeX Format:_
