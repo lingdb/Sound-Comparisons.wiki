@@ -1,6 +1,6 @@
 ### Cite As:
 
-Sadowsky, S., Aninao, M.J., & Heggarty, P. 2019. Sound Comparisons:  Mapudungun.
+Sadowsky, Scott, María José Aninao & Paul Heggarty. 2019. Sound Comparisons:  Mapudungun.
  https://soundcomparisons.com/Mapudungun
 
 ### BibTeX Format
