@@ -48,12 +48,12 @@ Mostly [Ludger Paschen](https://soundcomparisons.com/Contributors/LP) and [Jan M
 [Cormac Anderson](https://soundcomparisons.com/Contributors/CA) for Celtic,  
 [Lechosław Jocz](https://soundcomparisons.com/Contributors/LJ) for Slavic,  
 [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS) for Mapudungun,  
-mostly Aviva Shimelman](https://soundcomparisons.com/Contributors/AS) for Vanuatu.  
+mostly [Aviva Shimelman](https://soundcomparisons.com/Contributors/AS) for Vanuatu.  
 
 
 * **_Sound-File Editing and Mark-Up_**  
 Mostly [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA) and 
-Laura Wägerle](https://soundcomparisons.com/Contributors/LW).
+[Laura Wägerle](https://soundcomparisons.com/Contributors/LW).
 
 
 * **_Project Administration_**  
