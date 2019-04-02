@@ -26,7 +26,7 @@ Paschen, Ludger, Paul Heggarty, Warren Maguire, Jan Michalsky, Darja Dërmaku-Ap
 55 languages by [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
 38 by [Ludger Paschen](https://soundcomparisons.com/Contributors/LP), 
 7 by [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
-3 by [Warren Maguire](https://soundcomparisons.com/Contributors/WM), plus most varieties of [English](https://soundcomparisons.com/Englishes), 
+3 plus most varieties of [English](https://soundcomparisons.com/Englishes) by [Warren Maguire](https://soundcomparisons.com/Contributors/WM), 
 3 by [Ezequiel Koile](https://soundcomparisons.com/Contributors/EK), 
 2 by [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS).
 
@@ -47,14 +47,14 @@ other historical Germanic varieties by individual specialist scholars.
 
 * **_Project Administration_**  
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
-[Ludger Paschen](https://soundcomparisons.com/Contributors /LP),
+[Ludger Paschen](https://soundcomparisons.com/Contributors/LP), 
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
 [Laura Wägerle](https://soundcomparisons.com/Contributors/LW).
 
 
 * **_Quality Control and Meta-Data_**  
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
-[Ludger Paschen](https://soundcomparisons.com/Contributors /LP),
+[Ludger Paschen](https://soundcomparisons.com/Contributors/LP),
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
 [Matthew Boutilier](https://soundcomparisons.com/Contributors/MB).
 
