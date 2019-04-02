@@ -1,7 +1,7 @@
 ### _Cite As:_
 
-Heggarty, P., & Lawyer, L.C. 2019. Sound Comparisons:  Andes.  
-https://soundcomparisons.com/Andes
+Heggarty, Paul & Lewis C. Lawyer. 2019. Sound Comparisons:  Andes.
+ https://soundcomparisons.com/Andes
 
 ### _BibTeX Format:_
 
