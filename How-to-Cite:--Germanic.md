@@ -23,18 +23,21 @@ Paschen, Ludger, Paul Heggarty, Warren Maguire, Jan Michalsky, Darja Dërmaku-Ap
 
 
 * **_Fieldwork and Recordings_**  
-55 languages by [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
+70 languages recorded by [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
 38 by [Ludger Paschen](https://soundcomparisons.com/Contributors/LP), 
+11 by [Warren Maguire](https://soundcomparisons.com/Contributors/WM), 
 7 by [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
-3 plus most varieties of [English](https://soundcomparisons.com/Englishes) by [Warren Maguire](https://soundcomparisons.com/Contributors/WM), 
-3 by [Ezequiel Koile](https://soundcomparisons.com/Contributors/EK), 
-2 by [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS).
+2 by [Ezequiel Koile](https://soundcomparisons.com/Contributors/EK), 
+2 by [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS),
+2 by [Cormac Anderson](https://soundcomparisons.com/Contributors/CA), 
+1 by [Philippe Simon](https://soundcomparisons.com/Contributors/PS).
 
 * **_Phonetic Transcriptions_**  
-47 by [Ludger Paschen](https://soundcomparisons.com/Contributors/LP), 
-28 by [Warren Maguire](https://soundcomparisons.com/Contributors/WM), 
+51 languages transcribed by [Ludger Paschen](https://soundcomparisons.com/Contributors/LP), 
+37 by [Warren Maguire](https://soundcomparisons.com/Contributors/WM), 
 27 by [Jan Michalsky](https://soundcomparisons.com/Contributors/JM), 
-4 by [Eva Lasarcyk](https://soundcomparisons.com/Contributors/EL)
+4 by [Eva Lasarcyk](https://soundcomparisons.com/Contributors/EL), 
+1 (Shakespearean English) by [David Crystal](https://soundcomparisons.com/Contributors/DC), 
 6 historical Germanic varieties by [Matthew Boutilier](https://soundcomparisons.com/Contributors/MB), 
 other historical Germanic varieties by individual specialist scholars.
 
