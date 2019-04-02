@@ -16,12 +16,12 @@ Jocz, Lechoslaw & Paul Heggarty. 2019. Sound Comparisons:  Slavic & Baltic.
 (In each category, ranked by biggest contributions first.)
 
 * **_Project Design_**  
-[Paul Heggarty](https://soundcomparisons.com/C ontributors/PH),
+[Paul Heggarty](https://soundcomparisons.com/Contributors/PH),
 [Lechosław Jocz](https://soundcomparisons.com/Contributors/LJ).
 
 * **_Fieldwork and Recordings_**  
 [Lechosław Jocz](https://soundcomparisons.com/Contributors/LJ), 
-[Paul Heggarty](https://soundcomparisons.com/C ontributors/PH).
+[Paul Heggarty](https://soundcomparisons.com/Contributors/PH).
 
 * **_Phonetic Transcriptions_**  
 [Lechosław Jocz](https://soundcomparisons.com/Contributors/LJ).
