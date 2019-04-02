@@ -53,7 +53,7 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 
 * **_Quality Control and Meta-Data_**  
 Most cognate state assignment by [Mary Walworth](https://soundcomparisons.com/Contributors/MW).  
-Remainder of cognate state assignment by [Benjamin Touati](https://soundcomparisons.com/Contributors/BT).  
+Remaining cognate state assignment by [Benjamin Touati](https://soundcomparisons.com/Contributors/BT).  
 Other main quality control tasks by 
 [Aviva Shimelman](https://soundcomparisons.com/Contributors/AS), 
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
