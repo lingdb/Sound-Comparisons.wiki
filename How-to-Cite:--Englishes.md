@@ -39,7 +39,7 @@ Maguire, Warren & Paul Heggarty. 2019. Sound Comparisons:  Englishes.  Accents o
 * **_Project Administration_**  
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH),
 [Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
-[Warren Maguire](https: //soundcomparisons.com/Contributors/WM),
+[Warren Maguire](https://soundcomparisons.com/Contributors/WM),
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA).
 
 * **_Quality Control and Meta-Data_**  
