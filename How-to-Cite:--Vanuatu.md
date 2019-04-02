@@ -52,12 +52,13 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 [Russel Gray](https://soundcomparisons.com/Contributors/RG).
 
 * **_Quality Control and Meta-Data_**  
-Most cognate state assignment by [Mary Walworth](https://soundcomparisons.com/Contributors/MW),  
-remainder by [Benjamin Touati](https://soundcomparisons.com/Contributors/BT),  
-other main tasks by [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
+Most cognate state assignment by [Mary Walworth](https://soundcomparisons.com/Contributors/MW).  
+Remainder of cognate state assignment by [Benjamin Touati](https://soundcomparisons.com/Contributors/BT).  
+Other main quality control tasks by 
 [Aviva Shimelman](https://soundcomparisons.com/Contributors/AS), 
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
-[Laura Wägerle](https://soundcomparisons.com/Contributors/LW).
+[Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
+[Paul Heggarty](https://soundcomparisons.com/Contributors/PH).
 
 
 
