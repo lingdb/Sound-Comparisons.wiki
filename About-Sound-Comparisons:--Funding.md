@@ -28,4 +28,4 @@
 * Details can be seen at the entry for Sound Comparisons on the department's [research pages](https://www.shh.mpg.de/440148/soundcomparisons).  
 * Support for this phase has been provided by the DLCE department (director: [Russell Gray](https://soundcomparisons.com/Contributors/RG)), through its funding from the [Max Planck Society](https://www.mpg.de/en) (ultimately funded by the German taxpayer).
 * This phase has added the [Vanuatu](https://soundcomparisons.com/Vanuatu) study, completed the pilot study on Brazil](soundcomparisons.com/Brazil), and extended various existing studies, in particular on [Celtic](https://soundcomparisons.com/Celtic) and [Germanic](https://soundcomparisons.com/Germanic).
-* Ongoing programming work to further develop the [Sound Comparisons website](soundcomparisons.com) has been mostly by [Hans-Jörg Bibiko](https://soundcomparisons.com/Contributors/HJB) in this phase.
+* Ongoing programming work to further develop the [Sound Comparisons website](https://soundcomparisons.com) has been mostly by [Hans-Jörg Bibiko](https://soundcomparisons.com/Contributors/HJB) in this phase.
