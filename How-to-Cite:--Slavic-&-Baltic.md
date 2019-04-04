@@ -4,12 +4,13 @@ Jocz, Lechoslaw & Paul Heggarty. 2019. Sound Comparisons:  Slavic & Baltic.
 
 
 ### _BibTeX Format:_
-@misc{jocz_sound_2019,
+<pre>@misc{jocz_sound_2019,
 	title = {Sound {Comparisons}:  {Slavic} \& {Baltic}},
 	url = {https://soundcomparisons.com/Slavic},
 	author = {Jocz, Lechoslaw and Heggarty, Paul},
 	year = {2019},
 	keywords = {Baltic languages, Dialects, Phonetics, Recordings, Slavic languages, Sound Comparisons, Transcriptions}
+}</pre>
 
 
 ### _Contributions_
