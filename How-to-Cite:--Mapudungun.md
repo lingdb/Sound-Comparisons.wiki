@@ -5,13 +5,13 @@ Sadowsky, Scott, María José Aninao & Paul Heggarty. 2019. Sound Comparisons:  
 
 ### BibTeX Format
 
-@misc{sadowsky_sound_2019,
-	title = {Sound {Comparisons}:  {Mapudungun}},
-	url = {https://soundcomparisons.com/Mapudungun},
-	author = {Sadowsky, Scott and Aninao, María José and Heggarty, Paul},
-	year = {2019},
-	keywords = {Araucanian, Dialects, Mapuche, Mapudungun, Phonetics, Recordings, Sound Comparisons, Transcriptions}
-}
+	@misc{sadowsky_sound_2019,
+		title = {Sound {Comparisons}:  {Mapudungun}},
+		url = {https://soundcomparisons.com/Mapudungun},
+		author = {Sadowsky, Scott and Aninao, María José and Heggarty, Paul},
+		year = {2019},
+		keywords = {Araucanian, Dialects, Mapuche, Mapudungun, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	}
 
 ### Contributions
 (In each category, ranked by biggest contributions first.)
@@ -33,4 +33,3 @@ Sadowsky, Scott, María José Aninao & Paul Heggarty. 2019. Sound Comparisons:  
 
 * **Quality Control and Meta-Data**:  
 [Scott Sadowsky](https://soundcomparisons.com/Contributors/SS), [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA).
-
