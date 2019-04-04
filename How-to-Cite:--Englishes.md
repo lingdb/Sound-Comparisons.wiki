@@ -6,13 +6,13 @@ Maguire, Warren & Paul Heggarty. 2019. Sound Comparisons:  Englishes.  Accents o
 
 ### _BibTeX Format:_
 
-@misc{maguire_sound_2019,
-	title = {Sound {Comparisons}:  {Englishes}.  {Accents} of {English} from around the {World}},
-	url = {https://soundcomparisons.com/Englishes},
-	author = {Maguire, Warren and Heggarty, Paul},
-	year = {2019},
-	keywords = {Dialects, English Language, Phonetics, Recordings, Sound Comparisons, Transcriptions}
-}
+	@misc{maguire_sound_2019,
+		title = {Sound {Comparisons}:  {Englishes}.  {Accents} of {English} from around the {World}},
+		url = {https://soundcomparisons.com/Englishes},
+		author = {Maguire, Warren and Heggarty, Paul},
+		year = {2019},
+		keywords = {Dialects, English Language, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	}
 
 ### _Contributions_
 (In each category, ranked by biggest contributions first.)
@@ -46,7 +46,6 @@ Maguire, Warren & Paul Heggarty. 2019. Sound Comparisons:  Englishes.  Accents o
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
 [Ludger Paschen](https://soundcomparisons.com/Contributors/LP).
-
 
 
 
