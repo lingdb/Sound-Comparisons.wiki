@@ -8,13 +8,14 @@ Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky
 
 ### _BibTeX Format:_
 
-<pre>@misc{heggarty_sound_2019,
-	title = {Sound {Comparisons}:  {Exploring} {Diversity} in {Phonetics} across {Language} {Families}},
-	url = {https://soundcomparisons.com},
-	author = {Heggarty, Paul and Shimelman, Aviva and Abete, Giovanni and Anderson, Cormac and Sadowsky, Scott and Paschen, Ludger and Maguire, Warren and Jocz, Lechoslaw and Aninao, María José and Wägerle, Laura and Dërmaku-Appelganz, Darja and Silva, Ariel Pheula do Couto e and Lawyer, Lewis C. and Michalsky, Jan and Cabral, Ana Suelly Arruda Câmara and Walworth, Mary and Koile, Ezequiel and Runge, Jakob and Bibiko, Hans-Jörg},
-	year = {2019},
-	keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
-}</pre>
+
+	@misc{heggarty_sound_2019,
+		title = {Sound {Comparisons}:  {Exploring} {Diversity} in {Phonetics} across {Language} {Families}},
+		url = {https://soundcomparisons.com},
+		author = {Heggarty, Paul and Shimelman, Aviva and Abete, Giovanni and Anderson, Cormac and Sadowsky, Scott and Paschen, Ludger and Maguire, Warren and Jocz, Lechoslaw and Aninao, María José and Wägerle, Laura and Dërmaku-Appelganz, Darja and Silva, Ariel Pheula do Couto e and Lawyer, Lewis C. and Michalsky, Jan and Cabral, Ana Suelly Arruda Câmara and Walworth, Mary and Koile, Ezequiel and Runge, Jakob and Bibiko, Hans-Jörg},
+		year = {2019},
+		keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	}
 
 
 ### _Contributions_
@@ -63,7 +64,6 @@ Mostly [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH),
 
 * **_Quality Control and Meta-Data_**  
 Mostly [Paul Heggarty](https://soundcomparisons.com/Contributors/#/PH),  [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA),  [Ludger Paschen](https://soundcomparisons.com/#/Contributors/LP) and [Laura Wägerle](https://soundcomparisons.com/Contributors/#/LW).
-
 
 
 
