@@ -5,13 +5,13 @@ Heggarty, Paul & Lewis C. Lawyer. 2019. Sound Comparisons:  Andes.
 
 ### _BibTeX Format:_
 
-@misc{heggarty_sound_2019,
-	title = {Sound {Comparisons}:  {Andes}},
-	url = {https://soundcomparisons.com/Andes},
-	author = {Heggarty, Paul and Lawyer, Lewis C.},
-	year = {2019},
-	keywords = {Aymara, Chipaya, Dialects, Indigenous languages of the Andes, Kichwa, Mapudungun, Phonetics, Quechua, Quichua, Recordings, Sound Comparisons, Transcriptions, Uro, Uru}
-}
+	@misc{heggarty_sound_2019,
+		title = {Sound {Comparisons}:  {Andes}},
+		url = {https://soundcomparisons.com/Andes},
+		author = {Heggarty, Paul and Lawyer, Lewis C.},
+		year = {2019},
+		keywords = {Aymara, Chipaya, Dialects, Indigenous languages of the Andes, Kichwa, Mapudungun, Phonetics, Quechua, Quichua, Recordings, Sound Comparisons, Transcriptions, Uro, Uru}
+	}
 
 
 ### _Contributions_
@@ -34,5 +34,4 @@ Heggarty, Paul & Lewis C. Lawyer. 2019. Sound Comparisons:  Andes.
 
 * **_Quality Control and Meta-Data_**  
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), [Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW).
-
 
