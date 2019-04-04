@@ -4,13 +4,13 @@ Paschen, Ludger, Paul Heggarty, Warren Maguire, Jan Michalsky, Darja Dërmaku-Ap
 
 ### _BibTeX Format:_
 
-@misc{paschen_sound_2019,
-	title = {Sound {Comparisons}:  {Germanic}},
-	url = {https://soundcomparisons.com/Germanic},
-	author = {Paschen, Ludger and Heggarty, Paul and Maguire, Warren and Michalsky, Jan and Dërmaku-Appelganz, Darja and Boutilier, Matthew},
-	year = {2019},
-	keywords = {Dialects, Germanic Languages, Phonetics, Recordings, Sound Comparisons, Transcriptions}
-}
+	@misc{paschen_sound_2019,
+		title = {Sound {Comparisons}:  {Germanic}},
+		url = {https://soundcomparisons.com/Germanic},
+		author = {Paschen, Ludger and Heggarty, Paul and Maguire, Warren and Michalsky, Jan and Dërmaku-Appelganz, Darja and Boutilier, Matthew},
+		year = {2019},
+		keywords = {Dialects, Germanic Languages, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	}
 
 ### _Contributions_
 (In each category, ranked by biggest contributions first.)
@@ -60,7 +60,6 @@ other historical Germanic varieties by individual specialist scholars.
 [Ludger Paschen](https://soundcomparisons.com/Contributors/LP),
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
 [Matthew Boutilier](https://soundcomparisons.com/Contributors/MB).
-
 
 
 
