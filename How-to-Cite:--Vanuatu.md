@@ -5,13 +5,13 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 
 ### _BibTeX Format:_
 
-@misc{shimelman_sound_2019-1,
-	title = {Sound {Comparisons}:  {Vanuatu}},
-	url = {https://soundcomparisons.com/Vanuatu},
-	author = {Shimelman, Aviva and Heggarty, Paul and Takau, Lana and Walworth, Mary and Ennever, Tom and Rodriguez, Iveth and Dërmaku-Appelganz, Darja and Wägerle, Laura and Abete, Giovanni and Fitzpatrick, Tom and Duhamel, Marie-France and Touati, Benjamin and Kami, Kaitip W. and Colleran, Heidi and Gray, Russell},
-	year = {2019},
-	keywords = {Dialects, Malakula, Oceanic languages, Phonetics, Recordings, Sound Comparisons, Transcriptions, Vanuatu}
-}
+	@misc{shimelman_sound_2019-1,
+		title = {Sound {Comparisons}:  {Vanuatu}},
+		url = {https://soundcomparisons.com/Vanuatu},
+		author = {Shimelman, Aviva and Heggarty, Paul and Takau, Lana and Walworth, Mary and Ennever, Tom and Rodriguez, Iveth and Dërmaku-Appelganz, Darja and Wägerle, Laura and Abete, Giovanni and Fitzpatrick, Tom and Duhamel, Marie-France and Touati, Benjamin and Kami, Kaitip W. and Colleran, Heidi and Gray, Russell},
+		year = {2019},
+		keywords = {Dialects, Malakula, Oceanic languages, Phonetics, Recordings, Sound Comparisons, Transcriptions, Vanuatu}
+	}
 
 ### _Contributions_
 (In each category, ranked by biggest contributions first.)
@@ -59,7 +59,6 @@ Other main quality control tasks by
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
 [Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH).
-
 
 
 
