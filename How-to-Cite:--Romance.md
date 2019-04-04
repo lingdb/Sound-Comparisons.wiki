@@ -4,13 +4,13 @@ Heggarty, Paul & Giovanni Abete. 2019. Sound Comparisons:  Romance.
 
 
 ### _BibTeX Format:_
-@misc{heggarty_sound_2019-1,
-	title = {Sound {Comparisons}:  {Romance}},
-	url = {https://soundcomparisons.com/Romance},
-	author = {Heggarty, Paul and Abete, Giovanni},
-	year = {2019},
-	keywords = {Dialects, Phonetics, Recordings, Romance languages, Sound Comparisons, Transcriptions}
-}
+	@misc{heggarty_sound_2019-1,
+		title = {Sound {Comparisons}:  {Romance}},
+		url = {https://soundcomparisons.com/Romance},
+		author = {Heggarty, Paul and Abete, Giovanni},
+		year = {2019},
+		keywords = {Dialects, Phonetics, Recordings, Romance languages, Sound Comparisons, Transcriptions}
+	}
 
 
 ### _Contributions_
@@ -48,7 +48,6 @@ Heggarty, Paul & Giovanni Abete. 2019. Sound Comparisons:  Romance.
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
 [Giovanni Abete](https://soundcomparisons.com/Contributors/GA), 
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA).
-
 
 
 
