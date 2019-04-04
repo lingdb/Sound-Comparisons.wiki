@@ -5,13 +5,13 @@ Anderson, Cormac & Paul Heggarty. 2019. Sound Comparisons:  Celtic.
 
 ### _BibTeX Format:_
 
-@misc{anderson_sound_2019,
-	title = {Sound {Comparisons}:  {Celtic}},
-	url = {https://soundcomparisons.com/Celtic},
-	author = {Anderson, Cormac and Heggarty, Paul},
-	year = {2019},
-	keywords = {Celtic languages, Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
-}
+	@misc{anderson_sound_2019,
+		title = {Sound {Comparisons}:  {Celtic}},
+		url = {https://soundcomparisons.com/Celtic},
+		author = {Anderson, Cormac and Heggarty, Paul},
+		year = {2019},
+		keywords = {Celtic languages, Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	}
 
 ### _Contributions_
 (In each category, ranked by biggest contributions first.)
