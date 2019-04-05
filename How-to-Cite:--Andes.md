@@ -27,7 +27,7 @@ Heggarty, Paul & Lewis C. Lawyer. 2019. Sound Comparisons:  Andes.
 [Lewis C. Lawyer](https://soundcomparisons.com/#/Contributors/LL)
 
 * **_Sound-File Editing and Mark-Up_**  
-[Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), [Dante Oliva León](https://soundcomparisons.com/#/Contributors/DO), [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA), [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
+[Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), [Dante Oliva León](https://soundcomparisons.com/#/Contributors/DOL), [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA), [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
 
 * **_Project Administration_**  
 [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), [Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA).
