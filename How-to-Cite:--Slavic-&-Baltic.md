@@ -21,7 +21,7 @@ Jocz, Lechoslaw & Paul Heggarty. 2019. Sound Comparisons:  Slavic & Baltic.
 [Lechosław Jocz](https://soundcomparisons.com/#/Contributors/LJ).
 
 * **_Fieldwork and Recordings_**  
-17 languages by [Lechosław Jocz](https://soundcomparisons.com/Contributors/LJ),   
+17 languages by [Lechosław Jocz](https://soundcomparisons.com/#/Contributors/LJ),   
 15 by [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH),  
 3 by [Anton Stepikhov](https://soundcomparisons.com/#/Contributors/AS).
 
@@ -29,7 +29,7 @@ Jocz, Lechoslaw & Paul Heggarty. 2019. Sound Comparisons:  Slavic & Baltic.
 [Lechosław Jocz](https://soundcomparisons.com/#/Contributors/LJ).
 
 * **_Sound-File Editing and Mark-Up_**  
-[Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
+[Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA), 
 [Anton Stepikhov ](https://soundcomparisons.com/#/Contributors/AS), 
 [Lechosław Jocz](https://soundcomparisons.com/#/Contributors/LJ), 
 [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
