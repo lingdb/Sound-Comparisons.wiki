@@ -16,10 +16,10 @@ Paschen, Ludger, Paul Heggarty, Warren Maguire, Jan Michalsky, Darja Dërmaku-Ap
 (In each category, ranked by biggest contributions first.)
 
 * **_Project Design_**  
-[Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
-[Ludger Paschen](https://soundcomparisons.com/Contributors/LP), 
-[Warren Maguire](https://soundcomparisons.com/Contributors/WM), 
-[Jan Michalsky](https://soundcomparisons.com/Contributors/JM). 
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
+[Ludger Paschen](https://soundcomparisons.com/#/Contributors/LP), 
+[Warren Maguire](https://soundcomparisons.com/#/Contributors/WM), 
+[Jan Michalsky](https://soundcomparisons.com/#/Contributors/JM). 
 
 
 * **_Fieldwork and Recordings_**  
@@ -60,7 +60,6 @@ other historical Germanic varieties by individual specialist scholars.
 [Ludger Paschen](https://soundcomparisons.com/Contributors/LP),
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/Contributors/DA), 
 [Matthew Boutilier](https://soundcomparisons.com/Contributors/MB).
-
 
 
 
