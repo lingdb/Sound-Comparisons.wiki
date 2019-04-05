@@ -19,15 +19,15 @@ Silva, Ariel P.C., Laura Wägerle, Paul Heggarty & Ana Suelly Arruda Câmara Cab
 (In each category, ranked by biggest contributions first.)
 
 * **_Project Design_**  
-[Ariel Silva](https://soundcomparisons.com/Contributors/ASV), 
-[Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
-[Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
-[Ana Suelly Arruda Câmara Cabral](https://soundcomparisons.com/Contributors/ASC).
+[Ariel Silva](https://soundcomparisons.com/#/Contributors/ASv), 
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
+[Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), 
+[Ana Suelly Arruda Câmara Cabral](https://soundcomparisons.com/#/Contributors/ASC).
   
 * **_Fieldwork and Recordings_**  
-[Ariel Silva](https://soundcomparisons.com/Contributors/ASV), 
-[Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
-[Ana Suelly Arruda Câmara Cabral](https://soundcomparisons.com/Contributors/ASC),
+[Ariel Silva](https://soundcomparisons.com/#/Contributors/ASv), 
+[Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), 
+[Ana Suelly Arruda Câmara Cabral](https://soundcomparisons.com/#/Contributors/ASC),
 _et al._.
 
 
@@ -35,15 +35,15 @@ _et al._.
 -- pending --
 
 * **_Sound-File Editing and Mark-Up_**  
-[Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
-[Ariel Silva](https://soundcomparisons.com/Contributors/ASV), 
+[Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), 
+[Ariel Silva](https://soundcomparisons.com/#/Contributors/ASv), 
 _et al._.
 
 * **_Project Administration_**  
-[Laura Wägerle](https://soundcomparisons.com/Contributors/LW), 
-[Ariel Silva](https://soundcomparisons.com/Contributors/ASV), 
-[Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
-[Ana Suelly Arruda Câmara Cabral](https://soundcomparisons.com/Contributors/ASC).
+[Laura Wägerle](https://soundcomparisons.com/#/Contributors/LW), 
+[Ariel Silva](https://soundcomparisons.com/#/Contributors/ASv), 
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
+[Ana Suelly Arruda Câmara Cabral](https://soundcomparisons.com/#/Contributors/ASC).
 
 
 * **_Quality Control and Meta-Data_**  
