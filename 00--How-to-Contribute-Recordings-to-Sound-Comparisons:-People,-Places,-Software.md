@@ -73,7 +73,7 @@ This is a default order - folder names and functionalities may be changed and ad
 
 ***
 
-# PROGRAMMES
+# SOFTWARE
 
 We are using those audio-processing and file storing programmes:
 
