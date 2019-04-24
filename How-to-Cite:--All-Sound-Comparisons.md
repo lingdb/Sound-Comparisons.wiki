@@ -1,12 +1,30 @@
-_This is to cite Sound Comparisons **as an overall project**.  
-To cite **any one study on a specific language family** (e.g. Romance or Mapudungun) or **region** (e.g. Andes or Vanuatu), see the dedicated 'How to Cite' entry for that individual study._
+_This page explains how to cite Sound Comparisons **as an overall project**._  
 
-### _Cite As:_
+_Alternatively, if you wish to cite **any one study on a specific language family** or **region**, then please see the dedicated 'How to Cite' page for each:_ 
+[Europe](https://soundcomparisons.com/#/about/How-to-Cite:--Europe), 
+[Germanic](https://soundcomparisons.com/#/about/How-to-Cite:--Germanic), 
+[Englishes](https://soundcomparisons.com/#/about/How-to-Cite:--Englishes), 
+[Romance](https://soundcomparisons.com/#/about/How-to-Cite:--Romance), 
+[Slavic & Baltic](https://soundcomparisons.com/#/about/How-to-Cite:--Slavic), 
+[Celtic](https://soundcomparisons.com/#/about/How-to-Cite:--Celtic), 
+[Andes](https://soundcomparisons.com/#/about/How-to-Cite:--Andes), 
+[Mapudungun](https://soundcomparisons.com/#/about/How-to-Cite:--Mapudungun), 
+[Brazil](https://soundcomparisons.com/#/about/How-to-Cite:--Brazil), 
+[Vanuatu](https://soundcomparisons.com/#/about/How-to-Cite:--Vanuatu).
 
-Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky, Ludger Paschen, Warren Maguire, Lechoslaw Jocz, María José Aninao, Laura Wägerle, Darja Dërmaku-Appelganz, Ariel Pheula do Couto e Silva, Lewis C. Lawyer, Jan Michalsky, Ana Suelly Arruda Câmara Cabral, Mary Walworth, Ezequiel Koile, Jakob Runge & Hans-Jörg Bibiko. 2002. Sound Comparisons:  Exploring Diversity in Phonetics across Language Families.
- https://soundcomparisons.com
+----
+The overall Sound Comparisons project can be cited either:   
+a) as this online database and data explorer website, or   
+b) as a published launch paper, to appear in the _Proceedings of the International Congress of Phonetic Sciences 2019_
 
-### _BibTeX Format:_
+----  
+### _The Sound Comparisons **Website** — cite as ..._
+
+> Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky, Ludger Paschen, Warren Maguire, Lechoslaw Jocz, María José Aninao, Laura Wägerle, Darja Dërmaku-Appelganz, Ariel Pheula do Couto e Silva, Lewis C. Lawyer, Jan Michalsky, Ana Suelly Arruda Câmara Cabral, Mary Walworth, Ezequiel Koile, Jakob Runge & Hans-Jörg Bibiko.  
+> 2019.  Sound Comparisons:  Exploring Diversity in Phonetics across Language Families.  
+> https://soundcomparisons.com
+
+#### _BibTeX Format:_
 
 
 	@misc{heggarty_sound_2019,
@@ -16,8 +34,29 @@ Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky
 		year = {2019},
 		keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
 	}
+----  
+### _The Sound Comparisons Launch **Paper** ‒ cite as ..._
 
+> Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky, Ludger Paschen, Warren Maguire, Lechoslaw Jocz, María José Aninao, Laura Wägerle, Darja Dërmaku-Appelganz, Ariel Pheula do Couto e Silva, Lewis C. Lawyer, Ana Suelly Arruda Câmara Cabral, Mary Walworth, Jan Michalsky, Ezequiel Koile, Jakob Runge & Hans-Jörg Bibiko.  
+> Forthcoming.  Sound Comparisons:  A New Resource for Exploring Phonetic Diversity across Language Families of the World.  
+> In: Calhoun, S., P. Escudero, M. Tabain, & P. Warren (eds)  
+> Proceedings of the International Congress of Phonetic Sciences 2019. Canberra, Australia: Australasian Speech Science and Technology Association Inc.  
+> https://soundcomparisons.com
 
+#### _BibTeX Format:_
+
+@incollection{heggarty_sound_nodate,
+	address = {Canberra, Australia},
+	title = {Sound {Comparisons}:  {A} {New} {Resource} for {Exploring} {Phonetic} {Diversity} across {Language} {Families} of the {World}},
+	url = {https://soundcomparisons.com},
+	booktitle = {Proceedings of the {International} {Congress} of {Phonetic} {Sciences} 2019},
+	publisher = {Australasian Speech Science and Technology Association Inc.},
+	author = {Heggarty, Paul and Shimelman, Aviva and Abete, Giovanni and Anderson, Cormac and Sadowsky, Scott and Paschen, Ludger and Maguire, Warren and Jocz, Lechoslaw and Aninao, María José and Wägerle, Laura and Dërmaku-Appelganz, Darja and Silva, Ariel Pheula do Couto e and Lawyer, Lewis C. and Cabral, Ana Suelly Arruda Câmara and Walworth, Mary and Michalsky, Jan and Koile, Ezequiel and Runge, Jakob and Bibiko, Hans-Jörg},
+	editor = {Calhoun, S. and Escudero, P. and Tabain, M. and Warren, P.},
+	keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+}
+
+----  
 ### _Contributions_
 (In each category, ranked by biggest contributions first.)
 
