@@ -15,7 +15,8 @@ _Alternatively, if you wish to cite **any one study on a specific language famil
 ----
 The overall Sound Comparisons project can be cited either:   
 a) as this online database and data explorer website, or   
-b) as a published launch paper, to appear in the _Proceedings of the International Congress of Phonetic Sciences 2019_
+b) as a published launch paper, in the _Proceedings of the International Congress of Phonetic Sciences 2019_, free to downloaded from [this link](https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf):
+[https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf](https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf)
 
 ----  
 ### _The Sound Comparisons **Website** — cite as ..._
@@ -38,23 +39,29 @@ b) as a published launch paper, to appear in the _Proceedings of the Internation
 ### _The Sound Comparisons Launch **Paper** ‒ cite as ..._
 
 > Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky, Ludger Paschen, Warren Maguire, Lechoslaw Jocz, María José Aninao, Laura Wägerle, Darja Dërmaku-Appelganz, Ariel Pheula do Couto e Silva, Lewis C. Lawyer, Ana Suelly Arruda Câmara Cabral, Mary Walworth, Jan Michalsky, Ezequiel Koile, Jakob Runge & Hans-Jörg Bibiko.  
-> Forthcoming.  Sound Comparisons:  A New Resource for Exploring Phonetic Diversity across Language Families of the World.  
+> 2019.  Sound Comparisons:  A new resource for exploring phonetic diversity across language families of the world.  
 > In: Calhoun, S., P. Escudero, M. Tabain, & P. Warren (eds)  
 > Proceedings of the International Congress of Phonetic Sciences 2019. Canberra, Australia: Australasian Speech Science and Technology Association Inc.  
-> https://soundcomparisons.com
+> https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf
+
+
 
 #### _BibTeX Format:_
 
-@incollection{heggarty_sound_nodate,
+@inproceedings{heggarty_sound_2019,
 	address = {Canberra, Australia},
-	title = {Sound {Comparisons}:  {A} {New} {Resource} for {Exploring} {Phonetic} {Diversity} across {Language} {Families} of the {World}},
-	url = {https://soundcomparisons.com},
-	booktitle = {Proceedings of the {International} {Congress} of {Phonetic} {Sciences} 2019},
-	publisher = {Australasian Speech Science and Technology Association Inc.},
-	author = {Heggarty, Paul and Shimelman, Aviva and Abete, Giovanni and Anderson, Cormac and Sadowsky, Scott and Paschen, Ludger and Maguire, Warren and Jocz, Lechoslaw and Aninao, María José and Wägerle, Laura and Dërmaku-Appelganz, Darja and Silva, Ariel Pheula do Couto e and Lawyer, Lewis C. and Cabral, Ana Suelly Arruda Câmara and Walworth, Mary and Michalsky, Jan and Koile, Ezequiel and Runge, Jakob and Bibiko, Hans-Jörg},
-	editor = {Calhoun, S. and Escudero, P. and Tabain, M. and Warren, P.},
-	keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	title = {Sound {Comparisons}: {A} new online database and resource for researching phonetic diversity},
+	isbn = {978-0-646-80069-1},
+	url = {https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf},
+	booktitle = {Proceedings of the 19th {International} {Congress} of {Phonetic} {Sciences}},
+	publisher = {Australasian Speech Science and Technology Association},
+	author = {Heggarty, Paul and Shimelman, Aviva and Abete, Giovanni and Anderson, Cormac and Sadowsky, Scott and Paschen, Ludger and Maguire, Warren and Jocz, Lechoslaw and Aninao, María José and Wägerle, Laura and Dërmaku-Appelganz, Darja and Silva, Ariel Pheula do Couto e and Lawyer, Lewis C. and Michalsky, Jan and Cabral, Ana Suelly Arruda Câmara and Walworth, Mary and Koile, Ezequiel and Runge, Jakob and Bibiko, Hans-Jörg},
+	month = aug,
+	year = {2019},
+	keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions},
+	pages = {280--284}
 }
+
 
 ----  
 ### _Contributions_
