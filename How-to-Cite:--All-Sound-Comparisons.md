@@ -36,7 +36,7 @@ b) as a published launch paper, in the _Proceedings of the International Congres
 		keywords = {Dialects, Phonetics, Recordings, Sound Comparisons, Transcriptions}
 	}
 ----  
-### _The Sound Comparisons Launch **Paper** ‒ cite as ..._
+### _The Sound Comparisons Launch **Paper** — cite as ..._
 
 > Heggarty, Paul, Aviva Shimelman, Giovanni Abete, Cormac Anderson, Scott Sadowsky, Ludger Paschen, Warren Maguire, Lechoslaw Jocz, María José Aninao, Laura Wägerle, Darja Dërmaku-Appelganz, Ariel Pheula do Couto e Silva, Lewis C. Lawyer, Ana Suelly Arruda Câmara Cabral, Mary Walworth, Jan Michalsky, Ezequiel Koile, Jakob Runge & Hans-Jörg Bibiko.  
 > 2019.  Sound Comparisons:  A new resource for exploring phonetic diversity across language families of the world.  
