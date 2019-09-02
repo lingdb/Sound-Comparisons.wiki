@@ -4,13 +4,15 @@ Heggarty, Paul, Giovanni Abete, Cormac Anderson, Ludger Paschen, Lechoslaw Jocz,
 
 
 ### _BibTeX Format:_
-@misc{heggarty_sound_2019-2,
-	title = {Sound {Comparisons}:  {Europe}},
-	url = {https://soundcomparisons.com/Europe},
-	author = {Heggarty, Paul and Abete, Giovanni and Anderson, Cormac and Paschen, Ludger and Jocz, Lechoslaw and Maguire, Warren and Bibiko, Hans-Jörg},
-	year = {2019},
-	keywords = {Dialects, Europe, Phonetics, Recordings, Sound Comparisons, Transcriptions}
-}
+
+
+	@misc{heggarty_sound_2019-2,
+		title = {Sound {Comparisons}:  {Europe}},
+		url = {https://soundcomparisons.com/Europe},
+		author = {Heggarty, Paul and Abete, Giovanni and Anderson, Cormac and Paschen, Ludger and Jocz, Lechoslaw and Maguire, Warren and Bibiko, Hans-Jörg},
+		year = {2019},
+		keywords = {Dialects, Europe, Phonetics, Recordings, Sound Comparisons, Transcriptions}
+	}
 
 
 ### _Contributions_
@@ -55,7 +57,6 @@ Mostly:  [Paul Heggarty](https://soundcomparisons.com/Contributors/PH),
 [Paul Heggarty](https://soundcomparisons.com/Contributors/PH), 
 [Lechosław Jocz](https://soundcomparisons.com/Contributors/LJ), 
 [Giovanni Abete](https://soundcomparisons.com/Contributors/GA).
-
 
 
 
