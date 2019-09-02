@@ -14,8 +14,8 @@ _Alternatively, if you wish to cite **any one study on a specific language famil
 
 ----
 The overall Sound Comparisons project can be cited either:   
-a) as this online database and data explorer website, or   
-b) as a published launch paper, in the _Proceedings of the International Congress of Phonetic Sciences 2019_, free to downloaded from [this link](https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf):
+a) as this online database and data explorer **website**, or   
+b) as a published launch **paper**, in the _Proceedings of the International Congress of Phonetic Sciences 2019_, free to downloaded from [this link](https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf):
 [https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf](https://icphs2019.org/icphs2019-fullpapers/pdf/full-paper_490.pdf)
 
 ----  
