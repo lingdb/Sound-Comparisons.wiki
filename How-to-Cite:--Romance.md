@@ -22,8 +22,8 @@ Heggarty, Paul & Giovanni Abete. 2019. Sound Comparisons:  Romance.
 
 * **_Fieldwork and Recordings_**  
 91 languages recorded by [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH),  
-19 by [Giovanni Abete](https://soundcomparisons.com/#/Contributors/GA),  
-4 by [Ezequiel Koile](https://soundcomparisons.com/#/Contributors/EK).
+27 by [Giovanni Abete](https://soundcomparisons.com/#/Contributors/GA),  
+8 by [Ezequiel Koile](https://soundcomparisons.com/#/Contributors/EK).
 
 * **_Phonetic Transcriptions_**  
 [Giovanni Abete](https://soundcomparisons.com/#/Contributors/GA).
