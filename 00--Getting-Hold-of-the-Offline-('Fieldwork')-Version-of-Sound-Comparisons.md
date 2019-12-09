@@ -23,12 +23,15 @@ css  data  img  index.html  js  LICENSE  mapnik  README.md  sound
   The underlying website should be ready to use.
 
 
+Goto  
+https://soundcomparisons.com/offline
+
 ## Folder Structure
 
 * Main folder:  contains the actual programme, and is relatively small  [c. 80 MB zipped, as of 2019 12 01]. 
 * Within the main folder:  index.html and various subfolders:
 * Folder `sound`:  contains all sound files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
-* Folder `mapnik`:  contains most map tile image files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
-* Folder `mapnik1`:  contains other map tile image files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
+* Folder `mapnik`:  is the TERRAIN database fr XXXX   contains most map tile image files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
+* Folder `mapnik1`:   is the OpenStreetMap view.  contains other map tile image files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
 
 Since the map and sound files are so huge, it is also possible to download those just for a single study at a time.  In this case, the zipped file for a single region will be  of the order of  1.6 GB, for  the Vanuatu study, for example. 
