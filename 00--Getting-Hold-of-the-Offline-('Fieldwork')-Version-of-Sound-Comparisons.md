@@ -21,3 +21,14 @@ css  data  img  index.html  js  LICENSE  mapnik  README.md  sound
 4. In the background of the dialog box the website should start to render.
 5. It is now save to close the dialog box by clicking on `x`.
   The underlying website should be ready to use.
+
+
+## Folder Structure
+
+* Main folder:  contains the actual programme, and is relatively small  [c. 80 MB zipped, as of 2019 12 01]. 
+* Within the main folder:  index.html and various subfolders:
+* Folder `sound`:  contains all sound files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
+* Folder `mapnik`:  contains most map tile image files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
+* Folder `mapnik1`:  contains other map tile image files, and is therefore huge.    [c. 80 MB zipped, as of 2019 12 01]. 
+
+Since the map and sound files are so huge, it is also possible to download those just for a single study at a time.  In this case, the zipped file for a single region will be  of the order of  1.6 GB, for  the Vanuatu study, for example. 
