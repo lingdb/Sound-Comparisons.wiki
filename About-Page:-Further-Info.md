@@ -9,8 +9,8 @@ Welcome to Sound Comparisons, a website structure for exploring diversity in pho
 We already cover hundreds of regional languages, dialects and accents across various language families:
 
 * in Europe:  the [Romance](http://soundcomparisons.com/#/en/Romance/map//Lgs_Sln), [Germanic](http://www.soundcomparisons.com/#/en/Germanic/map//Lgs_Sln), [Balto-Slavic](http://www.soundcomparisons.com/#/en/Slavic/map//Lgs_Sln) and [Celtic](http://www.soundcomparisons.com/#/en/Celtic/map//Lgs_Sln) families, and [accents of English](http://www.soundcomparisons.com/#/en/Englishes/map//Lgs_Sln)
-* in the Andes:  the [Quechua, Aymara, Uru](http://www.soundcomparisons.com/#/en/Andean/map//Lgs_Sln) and [Mapudungun](http://www.soundcomparisons.com/#/en/Mapudungun/map//Lgs_Sln) families
-* in Vanuatu:  the Austronesian languages of [Malakula](http://www.soundcomparisons.com/#/en/Malakula/map//Lgs_Sln) island, the ‘Galapagos of language evolution’ 
+* in the Andes:  the [Quechua, Aymara, Uru](http://www.soundcomparisons.com/#/en/Andes/map//Lgs_Sln) and [Mapudungun](http://www.soundcomparisons.com/#/en/Mapudungun/map//Lgs_Sln) families
+* in Vanuatu:  the Austronesian languages of [Malakula](http://www.soundcomparisons.com/#/en/Vanuatu/map//Lgs_Sln) island, the ‘Galapagos of language evolution’ 
 
 Just hover the mouse over any map or table view to hear instantaneously the different pronunciations of the same 100-250 words [‘cognate’] across that family, recorded in our fieldwork campaigns.
 
