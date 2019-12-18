@@ -20,7 +20,7 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
 [Aviva Shimelman](https://soundcomparisons.com/#/Contributors/AS), 
 [Mary Walworth](https://soundcomparisons.com/#/Contributors/MW), 
-[Russel Gray](https://soundcomparisons.com/#/Contributors/RG).
+[Russell Gray](https://soundcomparisons.com/#/Contributors/RG).
 
 * **_Fieldwork and Recordings_**  
 135 languages of Malakula island by [Aviva Shimelman](https://soundcomparisons.com/#/Contributors/AS),  
