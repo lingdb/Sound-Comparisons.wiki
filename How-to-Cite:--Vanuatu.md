@@ -32,7 +32,7 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 * **_Phonetic Transcriptions_**  
 135 languages of Malakula island by [Aviva Shimelman](https://soundcomparisons.com/#/Contributors/AS),  
 28 languages of Ambae and Maewo islands by [Tom Ennever](https://soundcomparisons.com/#/Contributors/TE) and [Iveth Rodriguez](https://soundcomparisons.com/#/Contributors/IR),   
-10 languages of Pentecost and Malakula islands by[Lana Takau](https://soundcomparisons.com/#/Contributors/LT),  
+10 languages of Pentecost and Malakula islands by [Lana Takau](https://soundcomparisons.com/#/Contributors/LT),  
 6 languages of Epi and Emae islands by [Mary Walworth](https://soundcomparisons.com/#/Contributors/MW).
 
 * **_Sound-File Editing and Mark-Up_**  
@@ -47,9 +47,9 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 [Aviva Shimelman](https://soundcomparisons.com/#/Contributors/AS), 
 [Mary Walworth](https://soundcomparisons.com/#/Contributors/MW), 
 [Lana Takau](https://soundcomparisons.com/#/Contributors/LT), 
-[Kaitip Kami](https://soundcomparisons.com/#/Contributors/LT), 
-[Heidi Colleran](https://soundcomparisons.com/#/Contributors/LT), 
-[Russel Gray](https://soundcomparisons.com/#/Contributors/RG).
+[Kaitip Kami](https://soundcomparisons.com/#/Contributors/KK), 
+[Heidi Colleran](https://soundcomparisons.com/#/Contributors/HC), 
+[Russell Gray](https://soundcomparisons.com/#/Contributors/RG).
 
 * **_Quality Control and Meta-Data_**  
 Most cognate state assignment by [Mary Walworth](https://soundcomparisons.com/#/Contributors/MW).  
