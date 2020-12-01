@@ -6,8 +6,9 @@ To ensure that the former _Sound Comparisons: Mixe-Zoque_ remains citeable as su
 
 
 ### _Cite As:_
-Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-Appelganz & Mary Walworth. 2019. Sound Comparisons:  Malakula.
- https://soundcomparisons.com/Vanuatu
+
+Kondić, Ana, Darja Dërmaku-Appelganz & Paul Heggarty. 2019. Sound Comparisons: Mixe-Zoque.
+ https://soundcomparisons.com/MixeZoque
 
 
 ### _BibTeX Format:_
@@ -25,8 +26,8 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 (In each category, ranked by biggest contributions first.)
 
 * **_Project Design_**  
-[Ana Kondić](https://soundcomparisons.com/#/Contributors/AK),
-[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH). 
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
+[Ana Kondić](https://soundcomparisons.com/#/Contributors/AK).
 
 * **_Fieldwork and Recordings_**  
 [Ana Kondić](https://soundcomparisons.com/#/Contributors/AK).
@@ -40,6 +41,7 @@ Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-
 [Russell Gray](https://soundcomparisons.com/#/Contributors/RG).
 
 * **_Quality Control and Meta-Data_**  
+[Ana Kondić](https://soundcomparisons.com/#/Contributors/AK),
 [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA), 
 [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
 
