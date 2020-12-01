@@ -46,7 +46,13 @@ Sawaki, Yusuf, Jeanete Lekeneny, Emanuel Tutorop, Apriani Arilaha, Jimmi Kirihio
 1 language transcribed by [Stevani Karesina](https://soundcomparisons.com/#/Contributors/SK).
 
 * **_Sound-File Editing and Mark-Up_**  
-[Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA). 
+Main editor: [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA),
+3 languages marked up by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),
+3 languages marked up by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),
+2 languages marked up by [Yusuf Sawaki](https://soundcomparisons.com/#/Contributors/YS),
+2 languages marked up by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AA),
+2 languages marked up by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),
+1 language marked up by [Jimmi Kirihio](https://soundcomparisons.com/#/Contributors/JK).
 
 * **_Project Administration_**  
 [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
