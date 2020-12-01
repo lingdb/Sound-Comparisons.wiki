@@ -1,0 +1,46 @@
+## _Sound Comparisons: Mixe-Zoque_
+
+From 2019 to 2020, _Sound Comparisons_ hosted a **Mixe-Zoque** component.  As of December 2020, the data are now maintained at [Mixe-Zoque Voices](https://mixezoquevoices.clld.org/).
+
+To ensure that the former _Sound Comparisons: Mixe-Zoque_ remains citeable as such, below is a record of the online publication details from the original 'how to cite' page.  (To cite instead the _Mixe-Zoque Voices_ app, see https://mixezoquevoices.clld.org.)
+
+
+### _Cite As:_
+Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-Appelganz & Mary Walworth. 2019. Sound Comparisons:  Malakula.
+ https://soundcomparisons.com/Vanuatu
+
+
+### _BibTeX Format:_
+
+@misc{kondic_sound_2019,
+	title = {Sound {Comparisons}:  {Mixe}-{Zoque}},
+	url = {https://soundcomparisons.com/Mixe},
+	author = {Kondić, Ana and Dërmaku-Appelganz, Darja and Heggarty, Paul},
+	year = {2019},
+	keywords = {Dialects, Indigenous languages of Mexico, Languages, Mexico, Mixe, Mixe-Zoque, Phonetics, Recordings, Sound Comparisons, Zoque}
+}
+
+
+### _Contributions_
+(In each category, ranked by biggest contributions first.)
+
+* **_Project Design_**  
+[Ana Kondić](https://soundcomparisons.com/#/Contributors/AK),
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH). 
+
+* **_Fieldwork and Recordings_**  
+[Ana Kondić](https://soundcomparisons.com/#/Contributors/AK).
+
+* **_Sound-File Editing and Mark-Up_**  
+[Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA). 
+
+* **_Project Administration_**  
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 
+[Ana Kondić](https://soundcomparisons.com/#/Contributors/AK),
+[Russell Gray](https://soundcomparisons.com/#/Contributors/RG).
+
+* **_Quality Control and Meta-Data_**  
+[Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA), 
+[Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH).
+
+
