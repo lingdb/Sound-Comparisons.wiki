@@ -6,13 +6,13 @@ Kondić, Ana, Darja Dërmaku-Appelganz & Paul Heggarty. 2019. Sound Comparisons:
 
 ### _BibTeX Format:_
 
-@misc{kondic_sound_2019,
-	title = {Sound {Comparisons}:  {Mixe}-{Zoque}},
-	url = {https://soundcomparisons.com/Mixe},
-	author = {Kondić, Ana and Dërmaku-Appelganz, Darja and Heggarty, Paul},
-	year = {2019},
-	keywords = {Dialects, Indigenous languages of Mexico, Languages, Mexico, Mixe, Mixe-Zoque, Phonetics, Recordings, Sound Comparisons, Zoque}
-}
+	@misc{kondic_sound_2019,
+		title = {Sound {Comparisons}:  {Mixe}-{Zoque}},
+		url = {https://soundcomparisons.com/Mixe},
+		author = {Kondić, Ana and Dërmaku-Appelganz, Darja and Heggarty, Paul},
+		year = {2019},
+		keywords = {Dialects, Indigenous languages of Mexico, Languages, Mexico, Mixe, Mixe-Zoque, Phonetics, Recordings, Sound Comparisons, Zoque}
+	}
 
 
 ### _Contributions_
