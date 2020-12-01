@@ -4,13 +4,13 @@ Sawaki, Yusuf, Jeanete Lekeneny, Emanuel Tutorop, Apriani Arilaha, Jimmi Kirihio
 
 ### _BibTeX Format:_
 
-@misc{sawaki_sound_2019,
-	title = {Sound {Comparisons}: {West} {Papua}},
-	url = {https://soundcomparisons.com/WestPapua},
-	author = {Sawaki, Yusuf and Lekeneny, Jeanete and Tutorop, Emanuel and Arilaha, Apriani and Kirihio, Jimmi and Wabia, Boas and Tabuni, Simon and Karesina, Stevani and Mayor, Infak and Dërmaku-Appelganz, Darja and Gil, David and Heggarty, Paul},
-	year = {2019},
-	keywords = {Austronesian languages, Bird's Head, Dialects, Indigenous languages of West Papua, Languages, Papuan languages, Phonetics, Recordings, Sound Comparisons, Tanah Papua, Transcriptions, West Papua}
-}
+	@misc{sawaki_sound_2019,
+		title = {Sound {Comparisons}: {West} {Papua}},
+		url = {https://soundcomparisons.com/WestPapua},
+		author = {Sawaki, Yusuf and Lekeneny, Jeanete and Tutorop, Emanuel and Arilaha, Apriani and Kirihio, Jimmi and Wabia, Boas and Tabuni, Simon and Karesina, Stevani and Mayor, Infak and Dërmaku-Appelganz, Darja and Gil, David and Heggarty, Paul},
+		year = {2019},
+		keywords = {Austronesian languages, Bird's Head, Dialects, Indigenous languages of West Papua, Languages, Papuan languages, Phonetics, Recordings, Sound Comparisons, Tanah Papua, Transcriptions, West Papua}
+	}
 
 ### _Contributions_
 (In each category, ranked by biggest contributions first.)
