@@ -1,4 +1,4 @@
-### _Sound Comparisons: Vanuatu_
+## _Sound Comparisons: Vanuatu_
 
 From 2016 to 2020, _Sound Comparisons_ hosted a **Vanuatu** component.  As of December 2020, the data are now maintained at [Vanuatu Voices](https://vanuatuvoices.clld.org/).
 
