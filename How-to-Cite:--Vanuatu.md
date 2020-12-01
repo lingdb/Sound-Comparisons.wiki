@@ -1,3 +1,10 @@
+### Sound Comparisons: Vanuatu
+
+From 2016 to 2020, _Sound Comparisons_ hosted a **Vanuatu** component.  As of 03.12.2020, the data are now maintained at [Vanuatu Voices](https://vanuatuvoices.clld.org/).
+
+To ensure that the former _Sound Comparisons: Vanuatu_ remains citeable as such, below is a record of the online publication details from the original 'how to cite' page.  (To cite instead the _Vanuatu Voices_ app, see https://vanuatuvoices.clld.org.)
+
+
 ### _Cite As:_
 Shimelman, Aviva, Paul Heggarty, Giovanni Abete, Laura Wägerle, Darja Dërmaku-Appelganz & Mary Walworth. 2019. Sound Comparisons:  Malakula.
  https://soundcomparisons.com/Vanuatu
