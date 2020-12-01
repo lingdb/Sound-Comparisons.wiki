@@ -29,7 +29,7 @@ Sawaki, Yusuf, Jeanete Lekeneny, Emanuel Tutorop, Apriani Arilaha, Jimmi Kirihio
 [Russell Gray](https://soundcomparisons.com/#/Contributors/RG).
 
 * **_Fieldwork and Recordings_**  
-4 languages recorded by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AA),
+4 languages recorded by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AAr),
 4 languages recorded by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),
 2 languages recorded by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),
 2 languages recorded by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),
@@ -50,7 +50,7 @@ Main editor: [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contribut
 3 languages marked up by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),
 3 languages marked up by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),
 2 languages marked up by [Yusuf Sawaki](https://soundcomparisons.com/#/Contributors/YS),
-2 languages marked up by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AA),
+2 languages marked up by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AAr),
 2 languages marked up by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),
 1 language marked up by [Jimmi Kirihio](https://soundcomparisons.com/#/Contributors/JK).
 
