@@ -22,29 +22,29 @@ Sawaki, Yusuf, Jeanete Lekeneny, Emanuel Tutorop, Apriani Arilaha, Jimmi Kirihio
 [Russell Gray](https://soundcomparisons.com/#/Contributors/RG).
 
 * **_Fieldwork and Recordings_**  
-4 languages recorded by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AAr),
-4 languages recorded by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),
-2 languages recorded by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),
-2 languages recorded by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),
+4 languages recorded by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AAr),   
+4 languages recorded by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),   
+2 languages recorded by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),   
+2 languages recorded by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),   
 1 languages recorded by [Jimmi Kirihio](https://soundcomparisons.com/#/Contributors/JK).
 
 
 * **_Phonetic Transcriptions_**  
-4 languages transcribed by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),
-2 languages transcribed by [Jimmi Kirihio](https://soundcomparisons.com/#/Contributors/JK),
-2 languages transcribed by [Simon Tabuni](https://soundcomparisons.com/#/Contributors/ST),
-2 languages transcribed by [Emanuel Tutorop ](https://soundcomparisons.com/#/Contributors/ET),
-1 language transcribed by [Yusuf Sawaki](https://soundcomparisons.com/#/Contributors/YS),
-1 language transcribed by [Infak Mayor](https://soundcomparisons.com/#/Contributors/IM),
+4 languages transcribed by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),   
+2 languages transcribed by [Jimmi Kirihio](https://soundcomparisons.com/#/Contributors/JK),   
+2 languages transcribed by [Simon Tabuni](https://soundcomparisons.com/#/Contributors/ST),   
+2 languages transcribed by [Emanuel Tutorop ](https://soundcomparisons.com/#/Contributors/ET),   
+1 language transcribed by [Yusuf Sawaki](https://soundcomparisons.com/#/Contributors/YS),   
+1 language transcribed by [Infak Mayor](https://soundcomparisons.com/#/Contributors/IM),   
 1 language transcribed by [Stevani Karesina](https://soundcomparisons.com/#/Contributors/SK).
 
 * **_Sound-File Editing and Mark-Up_**  
-Main editor: [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA),
-3 languages marked up by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),
-3 languages marked up by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),
-2 languages marked up by [Yusuf Sawaki](https://soundcomparisons.com/#/Contributors/YS),
-2 languages marked up by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AAr),
-2 languages marked up by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),
+Main editor: [Darja Dërmaku-Appelganz](https://soundcomparisons.com/#/Contributors/DA),   
+3 languages marked up by [Jeanete Lekeneny](https://soundcomparisons.com/#/Contributors/JL),   
+3 languages marked up by [Emanuel Tutorop](https://soundcomparisons.com/#/Contributors/ET),   
+2 languages marked up by [Yusuf Sawaki](https://soundcomparisons.com/#/Contributors/YS),   
+2 languages marked up by [Apriani Arilaha](https://soundcomparisons.com/#/Contributors/AAr),   
+2 languages marked up by [Boas Wabia](https://soundcomparisons.com/#/Contributors/BW),  
 1 language marked up by [Jimmi Kirihio](https://soundcomparisons.com/#/Contributors/JK).
 
 * **_Project Administration_**  
