@@ -21,7 +21,9 @@ Heggarty, Paul & Lewis C. Lawyer. 2019. Sound Comparisons:  Andes.
 [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH)
 
 * **_Fieldwork and Recordings_**  
-50+ languages by [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH), 4 by [Aviva Shimelman](https://soundcomparisons.com/#/Contributors/AS), 1 by [Axel Schumacher](https://soundcomparisons.com/#/Contributors/ASch). 
+50+ languages by [Paul Heggarty](https://soundcomparisons.com/#/Contributors/PH),   
+4 by [Aviva Shimelman](https://soundcomparisons.com/#/Contributors/AS),   
+1 by [Axel Schumacher](https://soundcomparisons.com/#/Contributors/ASch). 
 
 * **_Phonetic Transcriptions_**  
 [Lewis C. Lawyer](https://soundcomparisons.com/#/Contributors/LL)
