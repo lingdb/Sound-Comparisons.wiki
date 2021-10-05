@@ -1,16 +1,16 @@
 ## _Funding and History of the _Sound Comparisons_ Research Project_
 
-### _Phase 1:  Funding:  AHRC, through the University of Sheffield_
+### _Phase 1.  Funding:  AHRC, through the University of Sheffield_
 * From July 2001 to June 2004, the _Sound Comparisons_ research project, database and website(s) began with _Sounds of the Andean Languages_, with its original explorer website in both [English](http://www.quechua.org.uk/Eng/Sounds/Home/HomeWords.htm) and in [Spanish](http://www.quechua.org.uk/Sp/Sounds/Home/HomeWords.htm).  
 * This was created by Paul Heggarty, based at the (then) [Dept of Linguistics and English Language](https://www.sheffield.ac.uk/english) at the [University of Sheffield](http://www.shef.ac.uk).  
 * This phase was supported from within a three-year research project _Quantitative Methods in Language Classification_  (PI [April McMahon](https://soundcomparisons.com/Contributors/AM)), funded by the [Arts and Humanities Research Council](https://ahrc.ukri.org/) in the UK.  Specific funding to produce the [Sounds of the Andean Languages website](http://www.quechua.org.uk/Eng/Sounds/Home/HomeWords.htm) website and an accompanying CD‑Rom was provided by an additional end-of-grant dissemination award, also from the AHRC. 
 
-### _Phase 2:  Funding:  AHRC, through the University of Edinburgh_
+### _Phase 2.  Funding:  AHRC, through the University of Edinburgh_
 * From March to June 2007, this short phase set up an [early version](http://www.lel.ed.ac.uk/research/gsound/Eng/Database/Phonetics/Englishes/Home/HomeMainFrameHolder.htm) of _Sound Comparisons_, which has since become [Sound Comparisons: Englishes](https://soundcomparisons.com/Englishes/).
 * This was created by Paul Heggarty during a three-month research post at the [Dept of Linguistics and English Language](http://www.lel.ed.ac.uk) at the [University of Edinburgh](http://www.ed.ac.uk).   
 * This phase was supported within a two-year research project _Sound Comparisons:  Dialect and Language Comparison and Classification by Phonetic Similarity_ (Oct. 2005 to Sept. 2007), research grant 112229 (PI [April McMahon](https://soundcomparisons.com/Contributors/AM)), also funded by the [Arts and Humanities Research Council](https://ahrc.ukri.org/) in the UK.  Specific funding to produce the website and an accompanying CD‑Rom was provided by an additional end-of-grant dissemination award, again from the AHRC. 
 
-### _Phase 3:  Funding:  Leverhulme Trust, through the University of Cambridge_
+### _Phase 3.  Funding:  Leverhulme Trust, through the University of Cambridge_
 * From July 2006 to September 2009, _Sound Comparisons_ underwent a major expansion, with extensive fieldwork to  add all three main European branches of Indo-European languages.  
 * This was done by Paul Heggarty, while based at the [McDonald Institute for Archaeological Research](https://www.mcdonald.cam.ac.uk/) at the [University of Cambridge](https://www.cam.ac.uk/).  
 * Support for this phase was provided by the [Leverhulme Trust](www.leverhulme.ac.uk), through its funding of the research project _European Populations: Languages and Origins_ (PI Colin Renfrew, lead investigator Paul Heggarty).  
@@ -24,8 +24,13 @@
 * Thee new website phase brought together all previous datasets, and this phase also expanded the original [Sounds of the Andean Languages](http://www.quechua.org.uk/Eng/Sounds/Home/HomeWords.htm) project, added the new [Sounds of Mapudungun](https://soundcomparisons.com/Mapudungun), and expanded the [Romance](https://soundcomparisons.com/Romance), and [Slavic](https://soundcomparisons.com/Slavic) studies in particular.  It also included most of the work for what has now become [Sound Comparisons: Celtic](https://soundcomparisons.com/Celtic), and began a pilot study on ten indigenous languages of [Brazil](https://soundcomparisons.com/Brazil).  
 
 ### _Phase 5.  Funding:  Max Planck Society, through MPI-SHH, Jena_
-* From September 2015 to the present, the project head Paul Heggarty has been [based at](www.shh.mpg.de/staff/heggarty) the [Dept of Linguistic and Cultural Evolution](https://www.shh.mpg.de/en) at the [Max Planck Institute for the Science of Human History](https://www.shh.mpg.de/en) in Jena, Germany.  
-* Details can be seen at the entry for Sound Comparisons on the department's [research pages](https://www.shh.mpg.de/440148/soundcomparisons).  
-* Support for this phase has been provided by the DLCE department (director: [Russell Gray](https://soundcomparisons.com/Contributors/RG)), through its funding from the [Max Planck Society](https://www.mpg.de/en) (ultimately funded by the German taxpayer).
-* This phase has added the [Vanuatu](https://soundcomparisons.com/Vanuatu) study, completed the pilot study on Brazil](https://soundcomparisons.com/Brazil), and extended various existing studies, in particular on [Celtic](https://soundcomparisons.com/Celtic) and [Germanic](https://soundcomparisons.com/Germanic).
+* From September 2015 to September 2021, the project head Paul Heggarty was [based at](www.shh.mpg.de/staff/heggarty) the [Dept of Linguistic and Cultural Evolution](https://www.shh.mpg.de/en) at the [Max Planck Institute for the Science of Human History](https://www.shh.mpg.de/en) in Jena, Germany, although relocated to MPI-EVA in Leipzig from Ocotber 2020.  
+* Details can be seen at the entry for Sound Comparisons on the department’s [research pages](https://www.shh.mpg.de/440148/soundcomparisons).  
+* Support for this phase was provided by the DLCE department (director: [Russell Gray](https://soundcomparisons.com/Contributors/RG)), through its funding from the [Max Planck Society](https://www.mpg.de/en) (ultimately funded by the German taxpayer).
+* This phase added the [Vanuatu](https://soundcomparisons.com/Vanuatu) study, completed the pilot study on Brazil](https://soundcomparisons.com/Brazil), and partially extended various existing studies, in particular on [Celtic](https://soundcomparisons.com/Celtic) and [Germanic](https://soundcomparisons.com/Germanic).
 * Ongoing programming work to further develop the [Sound Comparisons website](https://soundcomparisons.com/) has been mostly by [Hans-Jörg Bibiko](https://soundcomparisons.com/Contributors/HJB) in this phase.
+
+### _Phase 6.  Funding:  Max Planck Society, through MPI-EVA, Leipzig_
+* From September 2021 to the present, the project head Paul Heggarty has been based at the [Department of Human Behavior, Ecology and Culture](https://www.eva.mpg.de/ecology/) at the [Max Planck Institute for Evolutionary Anthropology](https://www.eva.mpg.de) in Leipzig, Germany.  
+* Support for this phase is provided by the DLCE department (director: Richard McElreath), through its funding from the [Max Planck Society](https://www.mpg.de/en) (ultimately funded by the German taxpayer).
+* This phase has taken over the web hosting for Sound Comparisons, and will continue to add individual recordings to various components.
