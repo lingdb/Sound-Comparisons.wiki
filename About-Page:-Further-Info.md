@@ -4,13 +4,13 @@ Sound Comparisons
 ## Exploring Diversity in Phonetics across Language Families
 
   
-Welcome to Sound Comparisons, a website structure for exploring diversity in phonetics across language families from around the world.  
+Welcome to _Sound Comparisons_, a website structure for exploring diversity in phonetics across language families from around the world.  
 
-We already cover hundreds of regional languages, dialects and accents across various language families:
+We already cover hundreds of regional languages, dialects and accents across various language families from Europe and South America:
 
 * in Europe:  the [Romance](http://soundcomparisons.com/#/en/Romance/map//Lgs_Sln), [Germanic](http://www.soundcomparisons.com/#/en/Germanic/map//Lgs_Sln), [Balto-Slavic](http://www.soundcomparisons.com/#/en/Slavic/map//Lgs_Sln) and [Celtic](http://www.soundcomparisons.com/#/en/Celtic/map//Lgs_Sln) families, and [accents of English](http://www.soundcomparisons.com/#/en/Englishes/map//Lgs_Sln)
 * in the Andes:  the [Quechua, Aymara, Uru](http://www.soundcomparisons.com/#/en/Andes/map//Lgs_Sln) and [Mapudungun](http://www.soundcomparisons.com/#/en/Mapudungun/map//Lgs_Sln) families
-* in Vanuatu:  the Austronesian languages of [Malakula](http://www.soundcomparisons.com/#/en/Vanuatu/map//Lgs_Sln) island, the ‘Galapagos of language evolution’ 
+* in Brazil:  a pilot project on ten indigenous languages of [Brazil](http://www.soundcomparisons.com/Brazil).
 
 Just hover the mouse over any map or table view to hear instantaneously the different pronunciations of the same 100-250 words [‘cognate’] across that family, recorded in our fieldwork campaigns.
 
@@ -20,3 +20,9 @@ Our website offers powerful tools for linguist researchers (to search and filter
 
 Paul Heggarty  
 
+
+
+_Sound Comparisons_ formerly hosted three other components, but these were removed when the project left the DLCE department at MPI-SHH in Jena, and transferred to the corresponding ‘Voices’ websites at the three links below.  These were the components on:
+* the many Austronesian languages of [Vanuatu](http://www.soundcomparisons.com/#/en/Vanuatu/map//Lgs_Sln)
+* the Mixe-Zoque family in Mexico
+* various language families in West Papua.  
