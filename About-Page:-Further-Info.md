@@ -18,7 +18,7 @@ These databases serve as input to linguistic research to measure how phonetic di
 
 Our website offers powerful tools for linguist researchers (to search and filter the database, download all detailed phonetic transcriptions and sound files, create citable links, etc.), but is also multilingual and user-friendly for the general public who actually speak all of these languages, many of them endangered.
 
-Paul Heggarty  
+
 
  
 
