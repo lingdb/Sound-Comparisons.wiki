@@ -20,9 +20,9 @@ Our website offers powerful tools for linguist researchers (to search and filter
 
 Paul Heggarty  
 
+ 
 
-**N.B.**:  
-_Sound Comparisons_ formerly hosted three other components, but these were removed when the project left the DLCE department at MPI-SHH in Jena, and transferred to the corresponding ‘Voices’ websites at the three links below.  These were the components on:
+**N.B.**:  _Sound Comparisons_ formerly hosted three other components, but these were removed when the project left the DLCE department at MPI-SHH in Jena, and transferred to the corresponding ‘Voices’ websites at the three links below.  These were the components on:
 * the many Austronesian languages of [Vanuatu](https://vanuatuvoices.clld.org/)
 * the [Mixe-Zoque](https://mixezoqueanvoices.clld.org/) language family in Mexico
 * various language families in [West Papua](https://papuanvoices.clld.org/).  
