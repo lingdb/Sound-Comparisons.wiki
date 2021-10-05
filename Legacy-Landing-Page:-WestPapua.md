@@ -1,8 +1,8 @@
 ## _Sound Comparisons: West Papua_
 
-From 2019 to 2020, _Sound Comparisons_ hosted a **West Papua** component.  As of December 2020, the data are now maintained at [West Papua Voices](https://westpapuavoices.clld.org/).
+From 2019 to 2020, _Sound Comparisons_ hosted a **West Papua** component.  As of December 2020, the data are now maintained at [West Papua Voices](https://papuanvoices.clld.org/).
 
-To ensure that the former _Sound Comparisons: West Papua_ remains citeable as such, below is a record of the online publication details from the original 'how to cite' page.  (To cite instead the _West Papua Voices_ app, see [here](https://westpapuavoices.clld.org).)
+To ensure that the former _Sound Comparisons: West Papua_ remains citeable as such, below is a record of the online publication details from the original 'how to cite' page.  (To cite instead the _West Papua Voices_ app, see [here](https://papuanvoices.clld.org).)
 
 
 ### _Cite As:_
