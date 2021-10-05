@@ -2,7 +2,7 @@
 
 From 2019 to 2020, _Sound Comparisons_ hosted a **Mixe-Zoque** component.  As of December 2020, the data are now maintained at [Mixe-Zoquean Voices](https://mixezoqueanvoices.clld.org/).
 
-To ensure that the former _Sound Comparisons: Mixe-Zoque_ remains citeable as such, below is a record of the online publication details from the original 'how to cite' page.  (To cite instead the _Mixe-Zoquean Voices_ app, see [here](https://mixezoqueanvoices.clld.org).)
+To ensure that the former _Sound Comparisons: Mixe-Zoque_ remains citeable as such, below is a record of the online publication details from the original ‘how to cite’ page.  (To cite instead the _Mixe-Zoquean Voices_ app, see [here](https://mixezoqueanvoices.clld.org).)
 
 
 ### _Cite As:_
